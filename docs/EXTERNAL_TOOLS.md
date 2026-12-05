@@ -1,6 +1,6 @@
 # Externe Binärwerkzeuge
 
-_Stand: 2026-08-12._
+_Aktualisiert am 2. Dezember 2026._
 
 Diese Datei dokumentiert lokale Binärwerkzeuge, deren Herkunft und Lizenz
 nicht über den Python-Paketmanager reproduziert werden. Eine funktionale
@@ -15,6 +15,7 @@ Lokale, am 2026-08-12 gemessene Identität:
 | Pfad im Repository | `aufTAKTCl.exe` |
 | SHA-256 | `35f9149cfef66df9b7ac7716953f859f2d37d34af1beb2d2db231062a4a1b523` |
 | Größe | `7.195.648` Bytes |
+| aufTAKT-Version | 4.2.0, eingebettete Buildkennung `4.2.0+e2277a8` |
 | PE-Dateiversion | nicht vorhanden |
 | PE-Produktversion | nicht vorhanden |
 | Hersteller-/Copyrightfeld | nicht vorhanden |
@@ -23,8 +24,8 @@ Lokale, am 2026-08-12 gemessene Identität:
 Die Aufrufsyntax `aufTAKTCl -i … -r …` und das Ausgabeformat entsprechen dem
 Command-Line-Beispiel der offiziellen
 [zplane-AUFTAKT-v4-Dokumentation](https://licensing.zplane.de/uploads/SDK/AUFTAKT/V4/manual/AUFTAKT_v4_sdk_documentation.pdf).
-Das stützt die Zuordnung zur Produktfamilie, beweist aber weder eine konkrete
-SDK-Version noch die Lieferkette dieser exakten Datei. Auch der erste
+Der Autor hat die lokale Version als 4.2.0 angegeben. Neben der Buildkennung
+enthält die EXE mehrere Pfade mit `aufTAKT-Windows_4.2.0`. Der erste
 auffindbare Git-Commit nennt als Nachricht nur `added analysis` und enthält
 keinen Herkunfts- oder Lizenzbeleg.
 
@@ -35,13 +36,13 @@ Repository liegt derzeit kein Lizenzvertrag, Herkunftsnachweis oder sonstiger
 Beleg für die Weitergabe dieser Binärdatei. Deshalb gilt:
 
 - exakte Quelle: **unbekannt**,
-- konkrete AUFTAKT-Version: **unbekannt**,
+- konkrete AUFTAKT-Version: **4.2.0**,
 - lokale Nutzungsberechtigung: **nicht im Repository belegt**,
 - Weitergabeberechtigung: **nicht belegt; nicht annehmen**.
 
 Der maschinenlesbare Spiegel steht in
-`config/auftakt_binary_provenance.json`. Der Analyse-Cache verwendet nicht
-eine geratene Versionsnummer, sondern den vollständigen Binary-SHA-256 als
+`config/auftakt_binary_provenance.json`. Der Analyse-Cache verwendet
+den vollständigen Binary-SHA-256 als
 technische Backendidentität. Vor einer Veröffentlichung oder Weitergabe des
 Repositories muss die Lizenzlage geklärt und die Binärdatei gegebenenfalls
 aus dem verteilten Artefakt entfernt werden.

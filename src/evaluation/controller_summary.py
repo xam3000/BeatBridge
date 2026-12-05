@@ -13,6 +13,7 @@ from src.evaluation.controller_figure import plot_gains
 from src.evaluation.controller_preflight import GROUPS, PLAN, historical, verify_run
 from src.evaluation.controller_repeats import check_repeat
 from src.evaluation.ml_control_study import _file_sha256
+from src.evaluation.recording_groups import recording_components
 
 
 def percentage(numerator, denominator):
@@ -78,28 +79,6 @@ def contrasts(equal, value, direct):
     gain = equal - value
     return dict(loss=value, equal_loss=equal, gain=gain, gain_pct_E=percentage(gain, equal),
                 direct_gain=equal-direct, share_pct_ED=percentage(gain, equal-direct))
-
-
-def recording_components(pairs, groups):
-    """Keep each directed edge, linking both roles by recording group."""
-    incident = defaultdict(list)
-    edges = [(groups[a], groups[b]) for a, b in pairs]
-    for index, (a, b) in enumerate(edges):
-        incident[a].append(index)
-        incident[b].append(index)
-    components = []
-    for a, _ in edges:
-        if a not in incident:
-            continue
-        pending = [a]
-        members = set()
-        while pending:
-            for index in incident.pop(pending.pop(), ()):
-                if index not in members:
-                    members.add(index)
-                    pending.extend(edges[index])
-        components.append(sorted(members))
-    return components
 
 
 def component_interval(differences, components):

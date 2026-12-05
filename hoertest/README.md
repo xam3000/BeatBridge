@@ -74,7 +74,11 @@ gunicorn --workers 2 --bind 127.0.0.1:8765 'hoertest.app:create_app()'
 
 Gunicorn lässt sich in der Serverumgebung mit `python -m pip install gunicorn` installieren. Der Reverse Proxy reicht den vollständigen öffentlichen Pfad und den ursprünglichen Host an die Anwendung weiter. Bei nginx kann der standortspezifisch geschützte `location /hoertest/`-Block dafür `proxy_set_header Host $http_host;` und `proxy_pass http://127.0.0.1:8765;` verwenden. Ein vorgeschalteter Cache muss für sämtliche Hörtestrouten deaktiviert sein. Die Linkadresse entspricht genau `BEATBRIDGE_STUDY_URL`. [Gunicorn-Dokumentation](https://gunicorn.org/run/)
 
-## Pilot und Auswertung
+## Endauswertung der durchgeführten Erhebung
+
+Für den bestätigten Abzug vom 05.12. gilt der P12-Befehl `confirmed-20261205` mit der versiegelten Rotationserhebung. Er führt die dokumentierten Verfahrensabweichungen im Bericht mit. [Befehl und benötigte private Dateien](../docs/masterarbeit/review_jp_20261118/p12/auswertung.md#abschlusslauf-für-den-bestätigten-run03-bestand)
+
+## Ursprünglicher Pilotplan und regulärer Abschluss mit belegtem Endtermin
 
 Für den Pilot läuft `pilot01` getrennt von der Erhebung hinter demselben HTTPS-Gruppenschutz. Eine außenstehende Person nutzt ihn am eigenen Gerät, unterbricht einmal im selben Browser und schließt den Test ab. Im [Prüfjournal](../docs/Bemerkungen.md) Datum, tatsächliche Gesamt- und Paarseitenzeit, Ladezeit je Clip, Verständnisprobleme und bestätigte Abgabe festhalten. Die eine Pilot-Paarseite misst einen Teil der für sieben Paare veranschlagten 30–40 Minuten. Die Pilotperson nimmt an der Erhebung nicht teil.
 
@@ -85,7 +89,12 @@ Zum vorab festgelegten Endtermin den Zugang schließen und den Dienst anhalten. 
 ```powershell
 $stichtag = Read-Host 'Vorab festgelegter Endtermin (ISO 8601, mit UTC-Offset)'
 .venv\Scripts\python.exe -m src.evaluation.p11_web seal output/institut_hoertest/ruecklauf output/institut_hoertest/originale --deadline $stichtag
-.venv\Scripts\python.exe -m src.evaluation.p12_descriptive output/institut_hoertest/originale output/institut_hoertest/ruecklauf/study_key.json output/institut_hoertest/auswertung.json --split final
 ```
 
-Für Pilotdaten gilt `--split development`. Die Auswertung der Erhebung weist die gestarteten, abgeschlossenen und unvollständigen Sitzungen, die tatsächlich besetzten Paarpositionen und die Schnittanker je Paar aus. Die Hörortangabe erlaubt eine zusätzliche deskriptive Auswertung. Ein Code bezeichnet eine Sitzung. Die Zahl verschiedener Personen lässt sich daraus allein nicht bestimmen. [Durchführung mit Rotation](PROTOKOLL.md) · [Methodenreview zur Weboberfläche](../docs/masterarbeit/review_jp_20261118/reviews/HOERTEST_INSTITUT.md)
+Nach der neutralen Prüfung und Sicherung bindet die Versuchsleitung ihre Abschlussnotiz an die Quittung. Der folgende Aufruf erzeugt Bericht, Tabellen und Abbildungen in einem neuen privaten Zielordner. Die Felder der Abschlussnotiz und die Denominatorregeln stehen in der [P12-Übergabe](../docs/masterarbeit/review_jp_20261118/p12/auswertung.md).
+
+```powershell
+.venv\Scripts\python.exe -m src.evaluation.p12_report main output/institut_hoertest/originale output/institut_hoertest/ruecklauf/study_key.json output/institut_hoertest/abschluss.json output/institut_hoertest/p12_bericht
+```
+
+Entwicklungsproben verwenden `p12_descriptive --split development`. Eine getrennte technische Reproduktion der Novemberprobe mit denselben finalen Clips verwendet `p12_descriptive --split final --technical-replay`. Eine Sitzungskennung bezeichnet einen Durchgang. Die Zahl verschiedener Menschen lässt sich daraus allein nicht bestimmen. [Durchführung mit Rotation](PROTOKOLL.md)

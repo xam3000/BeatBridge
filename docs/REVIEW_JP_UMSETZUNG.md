@@ -1,5 +1,47 @@
 # Review JP – Umsetzungsplan und Übergabe
 
+## Übergabe aus dem frischen P16-Gesamtaudit am 5. Dezember 2026
+
+**Nächster Auftrag ist F.** Neun der zehn Modellclips im historischen P10-Sichtungspaket gehören zu anderen Cues als den Erstplätzen des isolierten Studienkopfs (F16-7). § 5.6 schreibt die Differenz der Kosinusreferenzen zu eng einer Rechenoperation zu (F16-8). Die Endstudie verwendete bei allen sieben Paaren den vorgesehenen Kopf. Die 13 P12-Berichtsdateien und der vollständige P14-Export sind bytegleich reproduziert. F16-2 und F16-6 bleiben extern bzw. persönlich offen. [Aktuelles Urteil und Abnahmekriterien](REVIEW_JP_ABSCHLUSSAUDIT.md#gesamturteil-am-aktuellen-arbeitsbaum)
+
+## Abnahme von § 2.8 und § 5.1 am 5. Dezember 2026
+
+Die beiden letzten Textstellen zu F16-4 sind im neuen Schluss-PDF gegen die historische R3-Tauschmatrix geprüft. Damit sind F16-1, F16-3, F16-4 und F16-5 abgenommen. Ausstehend sind die formale Entscheidung der Betreuung (F16-2) und die persönlichen Hör- und Bedienprüfungen (F16-6). [Abschlussaudit mit Seitenbelegen](REVIEW_JP_ABSCHLUSSAUDIT.md#schlussabnahme-der-beiden-textstellen-zu-f16-4)
+
+## Unabhängiger Schlussreview der Vorfassung am 5. Dezember 2026
+
+Für F16-4 bleiben die Aussagen in § 2.8 und § 5.1 zum Vergleich mit der festen Trainingskurve zu präzisieren. Diskussion, Fazit und Messwerte sind bestätigt. F16-5 ist behoben. F16-2 und F16-6 bleiben extern offen. [Fundstellen und Korrektur für F](REVIEW_JP_ABSCHLUSSAUDIT.md#unabhängiger-schlussreview-zu-f16-4-und-f16-5)
+
+## Abnahme nach den beiden Restkorrekturen am 5. Dezember 2026
+
+F16-4 und F16-5 sind im neuen Schlussbuild fachlich abgenommen. F16-1 und F16-3 waren bereits bestätigt. F16-2 bleibt bei der Betreuung. Bei F16-6 stehen die persönlichen Hör- und Bedienprüfungen aus. [Abnahme und Belege je Befund](REVIEW_JP_ABSCHLUSSAUDIT.md#abnahme-der-restkorrekturen-f16-4-und-f16-5)
+
+## Unabhängige Nachprüfung nach F am 5. Dezember 2026
+
+F16-1 (P12-Abschlusslauf) und F16-3 (Rotation) sind bestätigt. F16-4 und F16-5 benötigen zwei Textkorrekturen am Vergleich mit der festen Kurve und an der Darstellung der Verlustfunktion. F16-2 bleibt bei der Betreuung. Bei F16-6 fehlen die persönlichen Prüfungen. [Befunde und konkrete Abnahmekriterien](REVIEW_JP_ABSCHLUSSAUDIT.md#unabhängige-nachprüfung-des-f-korrekturstands)
+
+## Meldung der Umsetzung vor der Nachprüfung am 5. Dezember 2026
+
+Vier Befunde sind behoben. Der datierte P12-Einstieg reproduziert den Ausnahmeabschluss mit allen acht CSVs. Das Register führt die Rotationserhebung als gültigen Studienlauf. Die Thesis beschreibt den R3- und den MERT-Vergleich samt den Eingaben des Proxy-Loss. F16-2 bleibt bei der Betreuung. Bei F16-6 ist die technische P14-Kreuzprüfung zugeordnet. Die noch fehlenden menschlichen Prüfungen bleiben offen. [Entscheidung je Befund](REVIEW_JP_ABSCHLUSSAUDIT.md#korrekturstand-nach-f) · [Korrigierte Thesis](../output/review_jp_20261118/f_p16/run01/thesis_final/CGThesis.pdf)
+
+## Ausgangsbefund von P16 vor F am 5. Dezember 2026
+
+Der [Abschlussaudit](REVIEW_JP_ABSCHLUSSAUDIT.md) reproduziert die P12-Schlussmatrix aus den Ratingereignissen, die gepaarten Controllerwerte, die Retrievalwerte und den Drei-Song-Export. Für die Endauswertung gilt das rotierende Institutspaket. Der dokumentierte reguläre Berichtseinstieg akzeptiert den tatsächlichen Ausnahmeabschluss ohne belegte Fristuhrzeit nicht. **Nächster Auftrag ist F**, mit den sechs priorisierten Befunden des Audits. Die formale Aufgabenabdeckung und die menschlichen Sichtungen bleiben offen. [Eigene Prüfläufe](Bemerkungen.md#05122026--p16-unabhängiger-abschlussaudit)
+
+## P15 abgeschlossen am 5. Dezember 2026
+
+Die [Thesis, Run07](../output/review_jp_20261118/p15_thesis/run07/CGThesis.pdf) führt die drei Fragen bis zu den abgeschlossenen Versuchen. [Evidenzzuordnung](RESULTS_EVIDENCE_LEDGER.md#p15--antworten-nach-abschluss-von-run03-am-05122026) und Anhang A.3 verknüpfen die Aussagen mit P06, P09/P10 und Run03. P5 bleibt ein historischer Entwicklungsvergleich. Alle 76 Seiten sind gesichtet, 31 Literaturkeys und 266 interne PDF-Links sind geprüft. Der unabhängige Abschlussaudit P16 bleibt ein eigener Auftrag.
+
+## P12 abgeschlossen am 5. Dezember 2026
+
+Der Autor hat den Endbestand bestätigt. Die erneut versiegelten Abgaben und alle fachlichen Ergebnisfelder stimmen mit dem privaten Abzug vom 02.12. überein. Alle Abgaben liegen vor dem genannten Endtag. Die ausstehende Integration in die Thesis (P15) umfasst die deskriptiven Befunde und die protokollierten Abweichungen. [Abschluss und Übergabe](masterarbeit/review_jp_20261118/p12/auswertung.md)
+
+## P12 am 2. Dezember 2026
+
+Nach der verblindeten Bestandsaufnahme wurde der gesicherte Abzug auf ausdrücklichen Wunsch des Autors für ihn privat entblindet und ausgewertet. Für die Endfassung folgen der Abschlussabzug und die Dokumentation der frühen Einsicht. [Prüfjournal](Bemerkungen.md#02122026--private-entblindung-vor-erhebungsschluss)
+
+Der reguläre Zwischenabzug umfasst 16 Starts und zehn vollständige Sitzungen mit 490 geprüften Wertungsclips. Darin sind beide zugelassenen Erstabgaben bereits enthalten. Die Erhebung läuft laut Autor bis Freitag, 04.12.2026. H1–H3 und die Metrikkorrelationen folgen nach Schließung und Versiegelung, anschließend P15. [Zwischenstand und Auswertungsweg](masterarbeit/review_jp_20261118/p12/auswertung.md)
+
 ## Rückmeldung vom 25. November 2026
 
 | Auftrag von JP | Stand und Nachweis |
@@ -144,13 +186,13 @@ Für alle vier Läufe sind Historie, `checkpoints/best.pt` und `checkpoints/late
 | P09 · abgeschlossen am 19.11. | P08 erfüllt | `p09_metrik/run01/` | Zwei Referenzen, zwölf trainierte Köpfe, 360 Epochen. [Parameter, Ergebnistabelle und Lernverläufe](masterarbeit/REVIEW_JP_P09_METRIK_20261119.md) · [geprüfte Checkpoints](masterarbeit/P09_VERIFIED_20261119.json) |
 | P10 · umgesetzt am 19.11. | P09 erfüllt | `p10_ranking/run01/` | [14 Offlinebedingungen, Kontrollfälle und Studienkopf](masterarbeit/REVIEW_JP_P10_RANKING_20261119.md), 26 Entwicklungspaare, reproduzierter CLI-Batch. [Zehn A/B-Paare für den Autor](../output/review_jp_20261118/p10_ranking/run02/autorensichtung/Sichtung.md). Autorensichtung offen. R_P10_01 und F abgeschlossen. |
 | P09/P10 · Fensterrevision vom 23.11. | Identische P08-Panels, Seeds und Budgets | `mert_fenster/train01/` | Neu trainierte Stufe 2 erreicht im Mittel 72,24 % auf der Auswahl-Validation. Für Protokoll V2 gilt der Checkpoint aus Epoche 6, Studienseed 20260926. [Vergleich und Auswahl](masterarbeit/REVIEW_JP_MERT_FENSTER_20261123.md) |
-| P11 · Neurender für den Institutsversuch | Autorenwahl vom 23.11. für sieben Paare mit aktuellen Verfahren und feste Regel-Anker | `output/institut_hoertest/run03_49/` | Je Paar sechs reguläre Übergänge und ein harter Schnitt, für alle dieselben 49 WAVs in zufälliger Reihenfolge. Vor der Erhebung steht der Probelauf am Institut aus. [Institutsdurchführung mit festen Ankern](../hoertest/PROTOKOLL_FESTE_ANKER.md) · [Technisches Renderprotokoll V2](EVALUATION_PROTOCOL_V2.md) |
-| P12 · Auswertung für V2 implementiert | Echte gesicherte Bewertungen stehen aus | `src/evaluation/p12_descriptive.py` | Die Auswertung fand die vorgegebenen Kontraste in künstlichen Daten wieder. Getrennte Nenner für fehlende Kurven- und Ankerwerte sind geprüft. [Auswertungsplan](EVALUATION_PROTOCOL_V2.md) |
+| P11 · Rotationserhebung durchgeführt | Sieben disjunkte Paare, rotierender Schnitt nach Betreuungsentscheidung | `output/institut_hoertest/run03_rotation/` | 63 Master, je Sitzung 49 Wertungsclips auf der Skala 1–7. Erforderlich ist das abgespielte Übergangsfenster. `run03_49` mit festen Regel-Ankern ist der historische Stand vom 23.11. [Durchführung](../hoertest/PROTOKOLL.md) · [Hörregel](../hoertest/DURCHFUEHRUNG_20261125.md) |
+| P12 · Endauswertung am 05.12. bestätigt und reproduziert | Autor bestätigt Endbestand, Fristuhrzeit und genaue Schließzeit unbekannt | `p12_auswertung/abschluss_20261205/` | Zehn abgegebene Sitzungen, 70 vollständige Panels, 21 besetzte Paar×Anker-Zellen. [Gültiger Abschlusslauf](masterarbeit/review_jp_20261118/p12/auswertung.md#abschlusslauf-für-den-bestätigten-run03-bestand) |
 | P13 · technisch abgeschlossen am 19.11. | P03 erfüllt | `p13_laengen/run03/` | Vier geprüfte Entwicklungs-WAVs, Standardbatch jetzt simple/fade/equal_power (zuvor zusätzlich tempo_fade). Expliziter Alias samplegleich, feste Modelle auf vier Takte beschränkt. [Fenster und Dateihashes](masterarbeit/review_jp_20261118/p13/verified.json). Der manuelle GUI-Durchklick durch den Autor steht aus. |
 | P14 · technisch umgesetzt am 23.11. | P13, unabhängig von Ratings | `p14_mashup/run01/` | [Drei Entwicklungsaufnahmen, Abschnittsauswahl, WAV und Kantenmanifest](masterarbeit/review_jp_20261118/p14/mashup.md). Zwei identische Exporte, 65,324 s. Manueller Durchklick offen. |
-| P15 · begonnen, Abschluss offen | P06, P10 und P14 belegt. P12 wartet auf Teilnehmerbewertungen. | [Geprüftes Zwischenstands-PDF](../output/review_jp_20261118/p15_thesis/run05/CGThesis.pdf) | Fünf Reviewkorrekturen umgesetzt. Nach P12 die Hörbefunde und den kapitelübergreifenden Abgleich ergänzen. |
-| P16 · geplant | P15, frischer Reviewer | `p16_audit/run01/` | `docs/REVIEW_JP_ABSCHLUSSAUDIT.md` mit Abdeckung, Stichproben und konkreter Korrekturliste |
-| R · P01, P06, P10 und beide P11-Fassungen geprüft | nach P01, P06, P10, P11, P14 | Bericht je Paket | [P11-Erstreview](masterarbeit/review_jp_20261118/reviews/R_P11_01.md) und [Kreuzreview von run02](masterarbeit/review_jp_20261118/reviews/R_P11_02.md). Technische Prüfung bestanden. |
+| P15 · abgeschlossen am 05.12. | P06, P09/P10, P12 und P13/P14 belegt | [Thesis, Run07](../output/review_jp_20261118/p15_thesis/run07/CGThesis.pdf) | Endauswertung und Verfahrensabweichungen integriert, Quellen verifiziert, Zahlen nachgerechnet, Schlussbuild und Sichtprüfung abgeschlossen. |
+| P16 · Audit am 05.12. durchgeführt | P15, frische Reviewsitzung | `p16_audit/run01/` | [Abdeckung, unabhängige Stichproben und Korrekturliste für F](REVIEW_JP_ABSCHLUSSAUDIT.md). Formale Abnahme offen. |
+| R · Technische Reviews zu P01, P06, P10, P11 und P14 | Nach den jeweiligen Paketen | Berichte und Prüfjournal | [P11-Erstreview](masterarbeit/review_jp_20261118/reviews/R_P11_01.md), [P11 run02](masterarbeit/review_jp_20261118/reviews/R_P11_02.md), [technischer P14-Kreuzreview vom 23.11.](Bemerkungen.md#23112026--unabhängige-technische-kreuzprüfung-des-mashup-exports) und [unabhängiger P16-Replay](REVIEW_JP_ABSCHLUSSAUDIT.md). Der manuelle GUI- und Höreindruck bleibt offen. |
 | F · bei Befund | zugehöriges R oder P16 | nächster freier Lauf des betroffenen Pakets | P01: vier Befunde behoben. P06: [Review R_P06_01](masterarbeit/review_jp_20261118/reviews/R_P06_01.md), ein P2-Befund zu den Intervallen für überlappende Trackpaare. F-1 bis F-7 sind behoben. F-8 ist durch `4651e51` erfüllt. |
 | O1 · Reserve | Pflichtphasen einschließlich Studie abgeschlossen, Zeitreserve nach Woche 3 ausgewiesen | `o1_kritiker/run01/` | Separater Machbarkeitsbericht zum gelernten Kritiker |
 | O2 · Reserve | dokumentierte Zeitreserve ohne Verschiebung der Pflichtteile | `o2_beat_this/run01/` | Optionaler Backend-/Cachevertrag, Entwicklungsvergleich und Migrationsgrenzen |

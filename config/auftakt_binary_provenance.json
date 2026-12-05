@@ -4,6 +4,8 @@
   "sha256": "35f9149cfef66df9b7ac7716953f859f2d37d34af1beb2d2db231062a4a1b523",
   "size_bytes": 7195648,
   "measured_at_utc": "2026-08-12",
+  "auftakt_version": "4.2.0",
+  "embedded_build_string": "4.2.0+e2277a8",
   "embedded_file_version": null,
   "embedded_product_version": null,
   "embedded_company_name": null,

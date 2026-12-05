@@ -1,3 +1,73 @@
+# 05.12.2026 – Erneuter P16-Gesamtaudit
+
+Die deskriptive Schlussauswertung, der vollständige Drei-Song-Export und der 76-seitige Thesisbuild sind reproduziert. Für F bleiben zwei neue Korrekturen am P10-Sichtungsmaterial und an einer Kausalformulierung in § 5.6. Die Betreuungsentscheidung und persönliche Hör- und Bediennachweise sind weiter offen. [Aktuelles Audit](REVIEW_JP_ABSCHLUSSAUDIT.md#gesamturteil-am-aktuellen-arbeitsbaum) · [Prüfjournal](Bemerkungen.md#05122026--frischer-p16-gesamtaudit-am-aktuellen-arbeitsbaum)
+
+# 05.12.2026 – Schlussabnahme der beiden Textstellen zu F16-4
+
+F16-4 ist behoben. Die korrigierten Passagen auf den Druckseiten 10 und 37 stimmen mit der historischen R3-Messung überein (F ≠ M bei S = M). Offen bleiben die Betreuungsentscheidung zu F16-2 und die persönlichen Hör- und Bedienprüfungen zu F16-6. [Aktuelles Urteil](REVIEW_JP_ABSCHLUSSAUDIT.md#schlussabnahme-der-beiden-textstellen-zu-f16-4) · [Geprüfte Thesis](../output/review_jp_20261118/f_p16/run03/thesis_final/CGThesis.pdf)
+
+# 05.12.2026 – Unabhängiger Schlussreview der Vorfassung
+
+F16-5 ist bestätigt. Bei F16-4 stimmen die Originalwerte, die Diskussion und das Fazit. Die Einordnung des Vergleichs mit der festen Kurve auf den Druckseiten 10 und 37 bleibt zu korrigieren. F16-2 und F16-6 sind weiterhin offen. [Urteil und Abnahmekriterien](REVIEW_JP_ABSCHLUSSAUDIT.md#unabhängiger-schlussreview-zu-f16-4-und-f16-5)
+
+# 05.12.2026 – Abnahme im vorangegangenen Korrekturlauf
+
+Diskussion und Fazit erläutern den Vergleich mit der festen R3-Kurve und den Kurventausch am festen Checkpoint. Beide Methodengleichungen führen die Kontrollen als direkten Eingang des Proxy-Loss. Die fachliche Gegenlese hat die Korrekturen am neu gesetzten Manuskript bestätigt. F16-2 und F16-6 bleiben offen. [Aktuelles Abschlussaudit](REVIEW_JP_ABSCHLUSSAUDIT.md#abnahme-der-restkorrekturen-f16-4-und-f16-5) · [Thesis](../output/review_jp_20261118/f_p16/run02/thesis_final/CGThesis.pdf)
+
+# 05.12.2026 – Unabhängige Nachprüfung nach F
+
+Der P12-Abschlusslauf und der Einstieg in die Rotationserhebung sind bestätigt. Zwei Manuskriptbefunde bleiben teilweise offen. Die Diskussion schreibt dem Vergleich mit der festen R3-Kurve einen Anpassungseffekt zu, und die Methodengleichungen lassen direkte Eingänge des Proxy-Loss aus. Die Messwerte wurden reproduziert. Die Entscheidung der Betreuung und die menschlichen Bedien- und Hörprüfungen stehen weiterhin aus. [Maßgebliches Reviewurteil](REVIEW_JP_ABSCHLUSSAUDIT.md#unabhängige-nachprüfung-des-f-korrekturstands)
+
+# 05.12.2026 – Umsetzungsstand von F vor der Nachprüfung
+
+Die [korrigierte Thesis](../output/review_jp_20261118/f_p16/run01/thesis_final/CGThesis.pdf) und der [reproduzierbare P12-Abschlusslauf](masterarbeit/review_jp_20261118/p12/auswertung.md#abschlusslauf-für-den-bestätigten-run03-bestand) liegen vor. Abschnittsauswahl, Baselines von einem bis vier Takten und ein vollständiger Drei-Song-Export sind technisch demonstriert. Eine Untersuchung mehrerer Mashups für Tanzperformances, gemessener Korrekturaufwand und Nutzbarkeit für Choreografien fehlen. Die formale Deckung entscheidet die Betreuung. Die offenen Bedien- und Hörprüfungen sind einzeln aufgeführt. [Status der sechs Befunde](REVIEW_JP_ABSCHLUSSAUDIT.md#korrekturstand-nach-f) · [Prüfjournal](Bemerkungen.md#05122026--f-nach-dem-abschlussaudit)
+
+# 05.12.2026 – P16 vor dem Korrekturlauf
+
+Der [unabhängige Abschlussaudit](REVIEW_JP_ABSCHLUSSAUDIT.md) bestätigt die acht deskriptiven Schlusswerte aus den tatsächlichen Ratingereignissen, den bytegleichen Drei-Song-Export und den neu gebauten 76-Seiten-Satz. Die private Endauswertung ist lokal reproduziert. Für F bleiben der dauerhaft reproduzierbare Einstieg für den Ausnahmeabschluss, die gültigen Studienverweise und präzisere Methodenaussagen. Manuelle Prüfbelege und die Entscheidung der Betreuung zum Aufgabenumfang sind offen. [Prüfjournal](Bemerkungen.md#05122026--p16-unabhängiger-abschlussaudit)
+
+# 05.12.2026 – P15 abgeschlossen
+
+Die [überarbeitete Masterarbeit](../output/review_jp_20261118/p15_thesis/run07/CGThesis.pdf) berichtet für sieben disjunkte Songpaare und zehn abgeschlossene Sitzungen einen H2-Betragsunterschied von −0,02 Punkten und SSL minus Regel von +0,46 Punkten. Der Anhang führt von F1–F3 zu den Ergebnismatrizen. Die 76 Seiten, alle 266 internen Links und die Tabellen sind geprüft. [Evidenzledger](RESULTS_EVIDENCE_LEDGER.md) · [Prüfjournal](Bemerkungen.md) · [Übergabe für P16](REVIEW_JP_UMSETZUNG.md)
+
+# 05.12.2026 – Hörversuch abgeschlossen, Endbestand geprüft
+
+Der Autor hat den vorliegenden Abzug als endgültig bestätigt. Er ist bytegleich mit der am 02.12. gesicherten Fassung. Die unabhängigen Rohdatenprüfungen und die erneute Auswertung reproduzieren die zehn vollständigen Sitzungen auf sieben disjunkten Trackpaaren. Der private [Abschlussbericht](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/BERICHT.md) und der [englische Textvorschlag](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/thesis_text.md) stehen für P15 bereit. [Prüfjournal und Abweichungen](Bemerkungen.md#05122026--abschlussbestätigung-des-hörversuchs)
+
+# 02.12.2026 – Verblindeter Zwischenstand des Institutshörversuchs
+
+**Später am selben Tag** hat der Autor eine private Entblindung dieses Abzugs angeordnet. Der private Zwischenbericht ist erstellt und unabhängig nachgerechnet. Die reguläre Erhebung läuft bis Freitag weiter. Die vorzeitige Einsicht und die nachträgliche Zulassung der zwei Erstabgaben sind bei der Endauswertung als Abweichungen zu berichten. [Verfahrensnachweis](Bemerkungen.md#02122026--private-entblindung-vor-erhebungsschluss)
+
+Der neue Institutsabzug enthält 16 Starts, zehn vollständige Abgaben und sechs offene Sitzungen. Alle 490 Wertungsclips der abgeschlossenen Sitzungen erfüllen die Eingabe- und Hörregel. Die beiden zugelassenen Erstabgaben sind bereits enthalten. Der Test läuft laut Autor bis Freitag, 04.12.2026. Die Auswertung der Hörurteile folgt nach dem dokumentierten Abschluss. [Stand und Vollständigkeitsprüfung](masterarbeit/review_jp_20261118/p12/auswertung.md)
+
+# 02.12.2026 – Masterarbeit überarbeitet, zwei Vorab-Sitzungen für die Auswertung zugelassen
+
+Die Autorenfassung nennt die eigene Erhebung „listening study“ bzw. „Hörversuch“. Die zwei vollständigen Erstabgaben mit den endgültigen Clips dürfen einmal in die spätere Auswertung eingehen. Die Methodik benennt die nachträgliche Zulassung und die Designkenntnis einer Person. Die Erhebung läuft. Abschnitt 2.1 verwendet alle acht eingeführten Begriffe im weiteren Kapitel. Abbildung 4.1 zeigt jetzt den Datenfluss des Controllertrainings auf Druckseite 27. Alle internen Links und Literaturverweise der 71-seitigen PDF sind geprüft. [Masterarbeit](../output/thesis_feedback_20261202/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#02122026--autorenfeedback-zur-masterarbeit)
+
+# 02.12.2026 – P12-Auswertung geprüft, Hauptstudienexport ausstehend
+
+Im Hörtestordner hat `responses.sqlite` 0 Sitzungen und 0 Ereignisse. Die zweite Datenbank enthält die zwei abgeschlossenen Abgaben der getrennten Novemberprobe. Für die Haupterhebung fehlen der reguläre Institutsabzug und der dokumentierte Erhebungsschluss. Das geprüfte Skript erzeugt nach der neutralen Prüfung H1–H3, vier sekundäre Korrelationen, Ausschlüsse, Ankerbesetzung, Tabellen und Abbildungen. Bisher liegen dafür ausschließlich synthetische Prüfergebnisse vor. [P12-Übergabe](masterarbeit/review_jp_20261118/p12/auswertung.md)
+
+# 30.11.2026 – Masterarbeit auf den laufenden Institutshörversuch beschränkt
+
+Die überarbeitete Thesis behandelt Run03 als einzigen eigenen Hörversuch. Beide Kurzfassungen, Methodik, Ergebnisse, Diskussion, Fazit und Anhang unterscheiden die laufende Erhebung von den abgeschlossenen technischen Vergleichen. Der Prüflauf bestätigt die 27 Literaturquellen und sämtliche internen PDF-Sprungziele. Nach dem Erhebungsschluss sind der datierte Abschluss, gültige Sitzungen und Panels, Ausschlüsse, Ankerbesetzung und die deskriptiven H1–H3-Kontraste zu berichten. [Geprüfte Fassung](../output/thesis_review_20261130/CGThesis.pdf) · [Entscheidungen und Prüfjournal](Bemerkungen.md#30112026--thesisüberarbeitung-zum-laufenden-institutshörversuch)
+
+# 30.11.2026 – Quellen und Ergebniszahlen der Overleaf-Thesis geprüft
+
+Der [Auditbericht](../AUDIT_CITATION_METHODOLOGY.md) bestätigt alle 27 verwendeten Literaturkeys, den erfolgreichen Build sowie die 35 gepaarten Controllerwerte und neun Retrieval-Werte. Die Daten reproduzieren den MERT-Vorsprung von 3,75 Prozentpunkten auf der Auswahl-Validation. Vor der Thesis-Überarbeitung sind insbesondere der Referenzmix bei Hein und das tatsächlich erforderliche Übergangsfenster im Institutsplayer zu präzisieren. Die regulären Hörurteile für F1 und den Transferteil von F2 stehen aus. [Prüfläufe und Quellenstand](Bemerkungen.md#30112026--quellen--zahlen--und-methodikaudit-der-overleaf-thesis)
+
+# 26.11.2026 – Achterzählung für alle 21 Run03-Stellen geprüft
+
+Die Hörtestauswahl erlaubt jeden geeigneten 4/4-Taktanfang. Zählt man den ersten erhaltenen Taktanfang je Aufnahme als Eins, wechselt die Achterphase bei neun der 21 Übergaben zwischen den Songs. Bei P07 liegen die B-Einsätze von Regel und Zufall einen Takt auseinander, während A bei beiden dieselbe Achterposition hat. Die musikalische Eins ist in den untersuchten Aufnahmen und Protokollen nicht annotiert. [Auszählung aller Stellen und Vergleich mit den durchgezählten aufTAKT-Schlägen](Bemerkungen.md#26112026--achterzählung-an-den-21-run03-übergangsstellen)
+
+# 26.11.2026 – JP ordnet beide Abgaben dem Probelauf zu
+
+Beide Personen haben bereits die endgültigen Clips gehört. Ihre Wertungen zählen ausschließlich zur Probe, und beide scheiden als Teilnehmende für die Haupterhebung aus. Vor einer Entscheidung über das Material bittet JP um die Zählzeiten im Achter für alle 21 Übergangsstellen und um eine Hörkontrolle mit Mitzählen bei P02 und P07. [Notiz zum Probelauf](../review_jp/PROBELAUF_20261126.md)
+
+# 26.11.2026 – Zwei technisch verwertbare Hörtest-Abgaben
+
+Der SQLite-Rücklauf enthält zwei vollständige Abgaben mit je 49 Wertungen und einen weiteren Start ohne Wertung. Die zum Institutsplayer passende Fensterfassung (`598d46a`) bestätigt alle 98 Wertungsclips und vier Übungsclips. Im P12-Probelauf mit Platzhalterwerten gingen alle 14 Paarseiten ein. Der ältere lokale Stand (`d858504`) verlangt noch das Clipende. Für die Hauptauswertung bleibt zu klären, ob die zwei Personen zur regulären Erhebung oder zur Probe eingeladen wurden und welcher Endtermin vorab festgelegt war. [Prüfung des SQLite-Rücklaufs](Bemerkungen.md#26112026--zwei-abgaben-im-sqlite-rücklauf-des-hörtests)
+
 # 25.11.2026 – Erfahrungsfragen und verpflichtendes Übergangsfenster umgesetzt
 
 Für die Übernahme auf einen anderen Rechner liegt das geprüfte [Zusatzdatenarchiv](../output/beatbridge_hoertest_daten_20261125.zip) bereit (309.358.961 Byte). Es enthält das vollständige aktuelle Hörtestpaket einschließlich Fensterindex, einen konsistenten Datenbankstand mit sechs Sitzungen/192 Ereignissen, die 14 Render-Metadaten und Prüfbelege. Alle Dateiprüfsummen sowie das entpackte Paket und die Datenbank wurden geprüft. Git liefert den Anwendungscode; das Archiv bleibt privat außerhalb von Git. [Kurzanleitung zum Serverstart](../hoertest/SERVERSTART.md) · [Prüfsumme](../output/beatbridge_hoertest_daten_20261125.zip.sha256) · [Transportprüfung](../output/hoertest_ui_20261125/data_archive_verified.json)

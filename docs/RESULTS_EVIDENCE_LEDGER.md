@@ -1,5 +1,45 @@
 # Results evidence ledger (2026-10-14; thesis update 2026-11-11)
 
+## Nachprüfung der Evidenz nach P16 am 05.12.2026
+
+**F3 nach der Manuskriptkorrektur.** Bei identischen historischen R3-Kurven gilt M = S = 0,320779 und F = 0,306628. Im v4-Gegenversuch ändert allein die Kontrollkurve den Verlust auch bei identischem Audio. § 2.8 und § 5.1 unterscheiden den Vergleich der festen Referenz mit dem Modell vom Kurventausch am festen Checkpoint. Die Gleichungen (3.3) und (3.12) führen die Kontrollen als direkte Eingänge des Verlusts. [R3-Nachrechnung und Schluss-PDF](REVIEW_JP_ABSCHLUSSAUDIT.md#schlussabnahme-der-beiden-textstellen-zu-f16-4) · [Gegenversuch zum Proxy-Loss](REVIEW_JP_ABSCHLUSSAUDIT.md#f16-5--methodenbeschreibung-bestätigt)
+
+| Frage | Befund nach F | Reproduktionsbeleg |
+|---|---|---|
+| F1 und Transferteil von F2 | Beim Replay des bestätigten Abzugs stimmen alle acht Ergebnistabellen mit den Originaldateien überein. Alle 21 Paar×Anker-Zellen sind besetzt. Die sieben disjunkten Paare tragen deskriptive Kontraste. | [Abschlusslauf](masterarbeit/review_jp_20261118/p12/auswertung.md#abschlusslauf-für-den-bestätigten-run03-bestand) · [Reproduzierte Matrix](../output/review_jp_20261118/f_p16/run01/p12/matrix.csv) |
+| F2, Retrieval | +3,75 Prozentpunkte für die gemessene isolierte MERT-Konfiguration gegenüber dem klassischen Kopf auf der Auswahl-Validation. Beide Köpfe unterscheiden sich auch in Eingabe und Kapazität. Die Gegenprobe mit demselben alten MERT-Kopf ergibt 85,59 % und 66,12 %. | [Konfigurationsvergleich](masterarbeit/review_jp_20261118/mert_fenster/validation.csv) · [Gegenprobe](masterarbeit/review_jp_20261118/mert_fenster/comparison.json) |
+| F3 | R3 historisch liefert dieselben Kurven auf 50 Cues. Im einzelnen revidierten Lauf variieren sie. Bei diesem Checkpoint steigt der Proxy-Loss beim Vertauschen von 0,24004 auf 0,35767. Start und Gain-Abbildung änderten sich gemeinsam. | [Gepaarte Matrix](masterarbeit/review_jp_20261118/p06_run02/matrix.csv) · [Korrigierte Thesis](../output/review_jp_20261118/f_p16/run03/thesis_final/CGThesis.pdf) |
+
+## P15 · Antworten nach Abschluss von Run03 am 05.12.2026
+
+| Frage | Experiment | Matrixzeilen und Artefakt | Belegte Antwort |
+|---|---|---|---|
+| F1 · Wie groß ist der Stellenkontrast gegenüber dem Kurvenkontrast? | Run03, sieben disjunkte Paare, zehn abgegebene Sitzungen, 70 vollständige Panels. | [P12-H2, P12-H3](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/matrix.csv), [sechs Zellen je Paar](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/paare.csv) | Top minus Zufall −0,01 und direkt optimiert minus Equal Power −0,04 Skalenpunkte. Differenz der Beträge aus den ungerundeten Mitteln −0,02 [−0,14; +0,33]. Kein belegter Vorrang der Stellenwahl. Das deskriptive Intervall für D−E [−0,20; +0,19] liegt oberhalb der Referenz −0,30. Nichtunterlegenheit bleibt offen. |
+| F2 · Was leisten MERT, klassische Merkmale und die Regel? | P08/P09/P10, getrennt kodierte Viertaktfenster, drei Seeds, 2.830 feste Panels auf Auswahl-Validation. Anschließend Regelvergleich auf 26 Entwicklungspaaren und H1 zwischen Aufnahmen in Run03. | [Validierung](masterarbeit/review_jp_20261118/mert_fenster/validation.csv), [gepaarter Gruppenbootstrap](masterarbeit/review_jp_20261118/mert_fenster/group_bootstrap.json), [Rangvergleich](masterarbeit/review_jp_20261118/mert_fenster/pairs.csv), [P12-H1 und alle vier P12-ρ](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/matrix.csv) | Gerichtete Köpfe mit MERT 72,24 % gegenüber klassisch 68,49 % Recall@1. Mit der Regel 0/26 gemeinsame erste Cues. Im Hörversuch SSL minus Regel +0,46 Punkte [−0,12; +1,14]. Der klassische Kopf wurde nicht gehört. Die vier sekundären Rangkorrelationen sind innerhalb der Paare deskriptiv. |
+| F3 · Was erklärt den Controllerbefund? | P06, native E/F/M/S/D auf demselben Empfangsaudio, einschließlich Gegenprobe zur R3-Ausgabe. Historisches P5 separat. | [P06 run02, R1–R4](masterarbeit/review_jp_20261118/p06_run02/matrix.csv), [Kontrollen und Initialisierung](masterarbeit/REVIEW_JP_P06_CONTROLLER_20261118.md), P5/P5a im Abschnitt „Hörstudien und Entwicklungsexporte“ dieses Ledgers | Die feste Train-Kurve schlägt R1 sowie den historischen, auf 50 Cues konstanten R3. R2, R3 mit neuer Ausgabe und R4 schlagen ihre festen Referenzen im nativen Proxy. P5 ergab 19 vollständige Gleichstände eines Raters. Run03 enthält direkte Kurvenoptimierung und liefert keinen neuen Vergleich trainierter Controller. |
+
+P13/P14 belegen den technischen Umfang über [die vier Baselinelängen](masterarbeit/review_jp_20261118/p13/verified.json) und [den Drei-Track-Export](masterarbeit/review_jp_20261118/p14/mashup.md). Die historischen Zuordnungen unten dokumentieren den jeweiligen früheren Kenntnisstand.
+
+
+**Fundstellen in der gesetzten Arbeit.** Kapitel 5.2–5.4 und 5.8 verwenden die unten ausgewiesenen Zeilen D1–D4, T1/T2, C1, R1–R5 und S1a. In 5.5 kommen S1b, die vier P06-Vergleiche sowie P5/P5a hinzu. Tabelle 5.3 führt die historische P10-Offlinematrix und die isolierten MERT-Zeilen zusammen. Tabelle 5.4 und die Grenzen der 20-ms-Auswahl folgen der [Tempo-Gegenprobe](masterarbeit/REVIEW_JP_TEMPO_20261123.md) und dem [Run03-Nachweis](masterarbeit/review_jp_20261118/p11/run03_rotation_verified.json). Tabellen 5.5/5.6 verwenden alle acht Schlussmatrixzeilen. Abbildung 5.1 und Tabelle A.1 verwenden die sechs Zellmittel je Paar, Tabelle A.1 zusätzlich die [Ankerbesetzungen](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/schnittanker.csv). Die Spannen beim Weglassen einer Sitzung stammen aus [sensitivitaet.csv](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/sensitivitaet.csv). Teilnahme, Hörorte, Profile und Ausschlüsse sind im gebundenen [Endbericht](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/auswertung.json) nachgewiesen.
+
+## P12 · Endstand am 5. Dezember 2026
+
+P12-H1, P12-H2, P12-H3 und die vier P12-ρ-Zeilen liegen als deskriptive Endauswertung des vom Autor bestätigten Run03-Bestands vor. Die [lokale Ergebnismatrix](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/matrix.csv) enthält für jeden Kontrast bzw. jede Metrik den Nenner, Schätzwert, das deskriptive Intervall und gegebenenfalls den Bezugswert. Den Status der früheren Zwischenstände unten ersetzt der [Abschlussnachweis](../output/review_jp_20261118/p12_auswertung/abschluss_20261205/abschlussnachweis.json).
+
+## P12 · Evidenzstand am 2. Dezember 2026
+
+Für Run03 liegt ein verblindeter Zwischenstand mit zehn vollständigen Abgaben unter 16 gestarteten Sitzungen vor. Die folgenden Zeilen bleiben bis zum Erhebungsschluss offen. Die bisherige numerische Kontrast- und Korrelationsmatrix trägt in jeder Zeile die Kennzeichnung „SYNTHETISCHE TESTDATEN“. [Übergabe und Reproduktion](masterarbeit/review_jp_20261118/p12/auswertung.md)
+
+| Matrixzeile | Design und Auswertungseinheit | Stand des Hörbefunds |
+|---|---|---|
+| P12-H1 / F2 | SSL minus Regel, jeweils über E/D. Gleicher Kandidatenpool je Run03-Paar. | Offen. |
+| P12-H2 / F1 | Mittel(SSL, Regel) minus Zufall und D minus E mit Vorzeichen. Differenz der Beträge nach der Paarmittelung. | Offen. |
+| P12-H3 / F1 | D minus E, Bezugswert −0,3 Punkte auf der Skala 1–7. | Offen. Sieben Paare erlauben nach V2 ausschließlich eine deskriptive Angabe. |
+| P12-ρ / F2 | Vier sekundäre Spearman-Korrelationen innerhalb jedes Paars über sechs E/D-Zellmittel für −Proxy-Loss, Regel, Render und SSL. Eigener Nenner je Metrik. | Alle vier offen. |
+
+Der [Run03-Nachweis](masterarbeit/review_jp_20261118/p11/run03_rotation_verified.json) bindet das finale Material, 14 Recording-Gruppen, sieben gerichtete Paare und den Rendervertrag. Die technischen Vergleichsbedingungen, 44,1 kHz, der isolierte MERT-Kopf und die Seedauswahl stehen im [V2-Protokoll](EVALUATION_PROTOCOL_V2.md) und in der [Kopfentscheidung](masterarbeit/review_jp_20261118/mert_fenster/selection.json). Der sekundäre Proxy stammt aus der Rohbrücke vor Gain. Am 2. Dezember hat der Autor die beiden vollständigen Erstabgaben mit den finalen Clips für diese Vergleiche zugelassen. Die Vorab-Sitzungen sind im Endbericht als solche auszuweisen. Die Werte im bisherigen technischen Prüfbericht sind synthetisch.
+
 ## P15 vor P12 · Zuordnung der Leitfragen am 24.11.2026
 
 Stand der Nachträge vom 25. November: Run03 verwendet rotierende Schnittanker. Die F2-Zeile enthält den gepaarten Gruppenbootstrap.
