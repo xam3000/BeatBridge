@@ -2,6 +2,8 @@
 
 Rückmeldung vom 25. November 2026. Geprüfter Stand: Commit `69a5c59` vom 23. November (deine Commits `e61ae2d` und `69a5c59`). Bezug: [Rückmeldung vom 22.11.](./RUECKMELDUNG_20261122.md) und dein [Umsetzungsdokument](../docs/REVIEW_JP_UMSETZUNG.md). Einstieg in alle Review-Dokumente: [README](./README.md).
 
+> **Status seit dem 6.12.2026:** Momentaufnahme. Die Abschnitte 9 und 10 gelten weiter, mit einer Ausnahme: Die Entscheidung vom 28.11., die Plätze 0 bis 2 nicht auszuwerten, hat die Betreuung am 6.12. aufgehoben. Den aktuellen Stand zeigt die [Rückmeldung vom 6.12.](./RUECKMELDUNG_20261206.md).
+
 Verlauf: erste Fassung am 23.11. geschrieben, am 25.11. übergeben. Am 25.11. kam die ausführliche Fassung von Abschnitt 9 dazu: die Schritte vor dem Hörtest und was außerdem vor der ersten Einladung feststehen muss. An den Befunden hat sich dabei nichts geändert. Die Datei hieß bis zum 25.11. `RUECKMELDUNG_20261123.md`.
 
 ## 1. Kurzfassung
@@ -281,6 +283,12 @@ Entschieden:
 
 - 23.11.2026: Der harte Schnitt rotiert über die drei Stellen, wie in Protokoll Version 2. Die festen Anker sind nicht genehmigt.
 - Nachtrag des Autors vom 25.11.2026: Die Betreuung hat die Erhebung über die geschützte Institutswebseite einschließlich Teilnahme von zu Hause freigegeben. Das ursprüngliche Entscheidungsdatum konnte der Autor nicht angeben. Die Erhebung soll zu einem festen Termin enden. Der genaue Termin steht noch aus.
+- 28.11.2026: Die Sitzungen im Ordner `probe/` des Servers zählen als Erhebung. Sie laufen dort seit dem 27.11. mit dem endgültigen Material und Commit `598d46a`, weil die Startdatei nie auf `studie/` umgestellt wurde. Daraus folgt:
+  - Nicht ausgewertet werden die drei Sitzungen vom 26.11. auf den Plätzen 0 bis 2: die Probeläufe der Betreuung und von Person B sowie ein abgebrochener Start. Das entspricht der [Notiz zum Probelauf](./PROBELAUF_20261126.md), Abschnitt 2.
+  - Die Auswertung kann einzelne Plätze bisher nicht gezielt ausschließen. `src/evaluation/p12_descriptive.py:75` schließt nur doppelte Personen oder Plätze aus. Diese Regel muss vor dem Ende der Erhebung im Code und im Protokoll stehen.
+  - Die Startdatei bleibt bis zum Ende auf `probe/`. In einer neuen Datenbank würde die Rotation wieder bei Platz 0 beginnen. `studie/` bleibt leer.
+  - Anwendung, Material und Übung bleiben bis zum Ende unverändert. Die Beobachtungen zur Übung und zur Nutzung am Telefon gehören in die Grenzen der Studie ([TESTLAEUFE.md](./TESTLAEUFE.md), Läufe 31 bis 34).
+- 28.11.2026: Die Erhebung endet am Freitag, 4. Dezember 2026. Ein früheres Ende ist möglich, wenn die Fristen der Arbeit es verlangen. Darüber entscheiden die Fristen, nicht die bis dahin erhobenen Daten.
 
 ## 11. Was nicht geprüft werden konnte
 

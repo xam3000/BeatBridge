@@ -2,13 +2,16 @@
 
 Dieser Ordner enthält die Unterlagen des Betreuer-Reviews: Befunde, Plan, Rückmeldungen, Prüfskripte und deren Ergebnisse. Diese Seite ist der Einstieg und wird bei jeder neuen Rückmeldung aktualisiert.
 
-Letzte Aktualisierung: 26. November 2026 mit der Notiz zum Probelauf, Stand `598d46a`. Letzte vollständige Rückmeldung: 25. November 2026, geprüfter Commit `69a5c59`.
+Letzte Aktualisierung: 7. Dezember 2026 mit der Zweitmeinung, dem Abgleich und der überarbeiteten Arbeitsliste bis zur Abgabe am 8.12., Stand `19a3344`, Thesis `f9aca6b`. Letzte vollständige Rückmeldung: 7. Dezember 2026.
 
 ## Was jetzt gilt
 
 | Frage | Dokument |
 |---|---|
-| Wo stehen wir, und was ist als Nächstes zu tun? | [RUECKMELDUNG_20261125.md](./RUECKMELDUNG_20261125.md) |
+| Wo stehen wir, und was ist als Nächstes zu tun? | [RUECKMELDUNG_20261207.md](./RUECKMELDUNG_20261207.md) |
+| Was galt vor und während der Erhebung, welche Entscheidungen hat die Betreuung getroffen? | [RUECKMELDUNG_20261125.md](./RUECKMELDUNG_20261125.md), Abschnitte 9 und 10 |
+| Wo stehen die Belege zur Rückmeldung vom 7.12.? | [PRUEFNOTIZEN_20261206.md](./PRUEFNOTIZEN_20261206.md) |
+| Was hat der zweite Leser gefunden, was wurde übernommen, was abgelehnt, welche Fehler hatte das erste Review? | [zweitmeinung/ABGLEICH_20261207.md](./zweitmeinung/ABGLEICH_20261207.md) |
 | Was hat der Probelauf auf dem Institutsserver ergeben, und was wird dazu gebraucht? | [PROBELAUF_20261126.md](./PROBELAUF_20261126.md) |
 | Was muss umgesetzt werden, was reicht zu benennen? Wie soll der Hörversuch aufgebaut sein? | [RUECKMELDUNG_20261122.md](./RUECKMELDUNG_20261122.md), Abschnitte 8 und 12 |
 | Was ist der Plan, und warum? | [ZUSAMMENFASSUNG_UND_AKTIONSPLAN.md](./ZUSAMMENFASSUNG_UND_AKTIONSPLAN.md) |
@@ -24,8 +27,12 @@ Wer neu einsteigt, liest zuerst die neueste Rückmeldung, dann den Aktionsplan. 
 | 18.11.2026 | [EINSCHAETZUNG.md](./EINSCHAETZUNG.md) | `56b982a` | Novelty, Gehalt, Angriffspunkte | Momentaufnahme. Abschnitt 4 durch den Aktionsplan abgelöst. |
 | 18.11.2026 | [ZUSAMMENFASSUNG_UND_AKTIONSPLAN.md](./ZUSAMMENFASSUNG_UND_AKTIONSPLAN.md) | `56b982a` | Kritikpunkte, zehn Grundsätze, Plan in Phasen | Gilt. Reihenfolge durch die Rückmeldung angepasst. |
 | 22.11.2026 | [RUECKMELDUNG_20261122.md](./RUECKMELDUNG_20261122.md) | `4651e51` | Umsetzungsstand, drei Befunde vor dem Hörversuch, nächste Schritte | Momentaufnahme. Am 23.11. ergänzt: Erklärungen, Entscheidung zur Paarzahl, Abschnitt 11 zu den Beat-Trackern, Abschnitt 12 zum Design des Hörversuchs, Einordnung Pflicht oder Benennen in Abschnitt 8. Die Abschnitte 8, 11 und 12 gelten weiter. |
-| 25.11.2026 | [RUECKMELDUNG_20261125.md](./RUECKMELDUNG_20261125.md) | `69a5c59` | Prüfung der Umsetzung: MERT, Tempo, Hörtest-Anwendung, Mashup-Export; was vor der Erhebung offen ist, mit Checkliste in Abschnitt 9 | Aktuell. Erste Fassung vom 23.11., hieß bis zum 25.11. `RUECKMELDUNG_20261123.md`. |
+| 25.11.2026 | [RUECKMELDUNG_20261125.md](./RUECKMELDUNG_20261125.md) | `69a5c59` | Prüfung der Umsetzung: MERT, Tempo, Hörtest-Anwendung, Mashup-Export; was vor der Erhebung offen ist, mit Checkliste in Abschnitt 9 | Momentaufnahme. Die Abschnitte 9 und 10 gelten weiter. Erste Fassung vom 23.11., hieß bis zum 25.11. `RUECKMELDUNG_20261123.md`. |
 | 26.11.2026 | [PROBELAUF_20261126.md](./PROBELAUF_20261126.md) | `598d46a` | Notiz zum Probelauf auf dem Institutsserver: was funktioniert, Zählraster, Übereinstimmung zweier Personen, Beobachtungen an der Anwendung, offene Fragen an den Autor | Aktuell. Ergänzt die Rückmeldung vom 25.11., ersetzt sie nicht. Enthält keine einzelnen Wertungen. |
+| 06.12.2026 | [RUECKMELDUNG_20261206.md](./RUECKMELDUNG_20261206.md) | `19a3344`, Thesis `f9aca6b` | Arbeitsliste bis zur Abgabe am 8.12.: Entscheidungen der Betreuung vom 6.12., Pflichtpunkte, Lesbarkeit, Material zum Einsetzen (Verlustfunktion, Maßstab der Controller) | Momentaufnahme, ersetzt durch die Rückmeldung vom 7.12. Grundlage der Zweitmeinung. |
+| 06.12.2026 | [PRUEFNOTIZEN_20261206.md](./PRUEFNOTIZEN_20261206.md) | `19a3344`, Thesis `f9aca6b` | Belege zur Rückmeldung vom 6.12.: Nachrechnungen, Abgleich Thesis gegen Code, Abgleich mit der Aufgabenstellung, Lesefassung der Befunde in vier Durchgängen | Beleg. Abschnitte 4 und 8 zur Kohorte durch die Entscheidung vom 6.12. überholt. Am 7.12. berichtigt, siehe Statuszeile. |
+| 07.12.2026 | [zweitmeinung/](./zweitmeinung/) | `19a3344`, Thesis `f9aca6b` | Zweitmeinung eines zweiten Modells: zwei Prompts, Auftrag an die ausführende Session, zwei Antworten (aufbereitet und roh), Laufbericht, [Abgleich](./zweitmeinung/ABGLEICH_20261207.md) | Beleg. Die Antworten sind unverändert. Was davon gilt, steht im Abgleich. |
+| 07.12.2026 | [RUECKMELDUNG_20261207.md](./RUECKMELDUNG_20261207.md) | `19a3344`, Thesis `f9aca6b` | Arbeitsliste bis zur Abgabe am 8.12. nach dem Abgleich: Pflicht A1 bis A5 (Lesbarkeit zuerst), Punkte bei Restzeit B1 bis B8, Material zum Einsetzen, Änderungen gegenüber dem 6.12. | Aktuell. |
 | laufend | [TESTLAEUFE.md](./TESTLAEUFE.md) | je Lauf | Protokoll aller im Review ausgeführten Läufe | Wird fortgeschrieben. |
 
 ## Ordner
@@ -33,6 +40,8 @@ Wer neu einsteigt, liest zuerst die neueste Rückmeldung, dann den Aktionsplan. 
 ### `scripts/`
 
 Alle Skripte starten aus dem Repo-Root und schreiben nur nach `review_jp/`.
+
+Seit dem 27.11.2026 liegen die lokalen Daten vom August (`output/`, `musik/`) nicht mehr im Projektordner des Review-Rechners. Die Skripte `b1` bis `b5` laufen dort erst wieder, wenn der Autor die Daten neu bereitstellt. Ihre Ergebnisse vom 13.11. stehen in `results/`.
 
 | Skript | Wozu | Braucht | Status |
 |---|---|---|---|

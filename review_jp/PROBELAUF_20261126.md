@@ -1,6 +1,6 @@
 # Notiz zum Probelauf auf dem Institutsserver
 
-Notiz vom 26. November 2026. Stand des Codes: Commit `598d46a`. Die Notiz ergänzt die [Rückmeldung vom 25.11.](./RUECKMELDUNG_20261125.md) und ersetzt sie nicht; deren Abschnitt 9 bleibt die Checkliste vor der ersten Einladung. Einstieg in alle Review-Dokumente: [README](./README.md).
+Notiz vom 26. November 2026. Stand des Codes: Commit `598d46a`. Die Notiz ergänzt die [Rückmeldung vom 25.11.](./RUECKMELDUNG_20261125.md) und ersetzt sie nicht; deren Abschnitt 9 bleibt die Checkliste vor der ersten Einladung. Einstieg in alle Review-Dokumente: [README](./README.md). Nachtrag vom 28.11.: Seit dem 27.11. läuft im selben Ordner die Erhebung, siehe Abschnitt 10 der Rückmeldung vom 25.11.
 
 ## 1. Kurzfassung
 
