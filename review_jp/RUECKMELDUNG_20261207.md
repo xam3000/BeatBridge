@@ -18,7 +18,7 @@ Entscheidungen der Betreuung vom 6.12.2026:
 
 Entscheidung der Betreuung vom 7.12.2026:
 
-4. Die Arbeit trägt den Titel der Aufgabenstellung (A5, Nr. 6).
+4. Das Titelblatt trägt beide angemeldeten Titel, den englischen und den deutschen (A5, Nr. 6).
 
 **So gehst du vor.** Abschnitt 2 ist Pflicht und braucht rund 12 Stunden. Arbeite ihn in der Reihenfolge A1 bis A5 ab. Abschnitt 3 kommt nur dran, wenn danach Zeit bleibt.
 
@@ -125,7 +125,7 @@ Fundstellen: `05_results.tex:7`, `:32`, `:54-86`, `:91`, `:121`.
    | `05_results.tex:50` | Der variable Lauf „completed epoch 40“, im Gegensatz zu den drei anderen, die „stopped“. | Auch dieser Lauf endete in Epoche 40 durch die Geduldsgrenze, bei einer Obergrenze von 100. So steht es in deinem `docs/RESULTS_EVIDENCE_LEDGER.md:198-201`. |
 
    Dazu ein Satz zu den Eingaben. Nach deiner `p06/evidence.json` sind im festen Format 13 der 54 zeitabhängigen Kanäle und 5 der 16 globalen Werte in allen Beispielen gleich. Dazu gehören die Phasen, die Phrasenmerkmale und `beat_pulse_confidence`, das im Code fest auf 1,0 steht (`src/features/extract_track.py:408`). `03_mainPart.tex:104` zählt diese Kanäle als Merkmale auf. Der Leser soll wissen, dass sie dem Netz nichts über den einzelnen Übergang sagen.
-6. **Titel der Aufgabenstellung übernehmen** (5 min). In `overleaf/meta.tex:7` steht „BeatBridge: Using Self-Supervised Learning for DJ-Style Transitions“. Die Aufgabenstellung nennt als Titel „KI-gestützte Generierung musikalischer Übergänge für Tanz-Mashups mittels Self-Supervised Learning“. Die Vorlage sagt in `meta.tex:2-3` selbst, dass der Titel genau der Anmeldung entsprechen muss. Setze den Titel der Aufgabenstellung wörtlich ein. „BeatBridge“ bleibt im Text der Name deines Systems.
+6. **Beide Titel aufs Titelblatt** (5 min). Die Arbeit ist mit einem englischen und einem deutschen Titel angemeldet. Auf dem Titelblatt steht heute nur „BeatBridge: Using Self-Supervised Learning for DJ-Style Transitions“ (`overleaf/meta.tex:7`). Der deutsche Titel der Aufgabenstellung fehlt: „KI-gestützte Generierung musikalischer Übergänge für Tanz-Mashups mittels Self-Supervised Learning“. Die Vorlage druckt bei einer Masterarbeit beide Titel untereinander, wenn beide gesetzt sind (`cg.cls:171-172`, `:408-411`). Ergänze in `meta.tex` die Zeile `\germantitle{…}` mit dem deutschen Titel im Wortlaut der Aufgabenstellung. Prüfe, dass `\title{…}` genau dem englischen Titel der Anmeldung entspricht, wie es `meta.tex:2-3` verlangt.
 
 ## 3. Wenn danach Zeit bleibt
 
@@ -315,7 +315,7 @@ Neu:
 - A4: Kürzel vor ihrer Einführung (`R3`, `R4`, `P5`).
 - A5, Nr. 3: die aufgeschlüsselte Stellenwahl.
 - A5, Nr. 5: acht Stellen, an denen Text und Code auseinanderliegen, und die konstanten Eingabekanäle.
-- A5, Nr. 6: der Titel der Aufgabenstellung, Entscheidung vom 7.12.
+- A5, Nr. 6: beide angemeldeten Titel aufs Titelblatt, Entscheidung vom 7.12.
 - B5 bis B7: 53 gegen 54, Parameterzahl der Köpfe, Raster der festen Controller, DSP, Vorgabe „Informatik“ auf dem Titelblatt.
 
 Umgestellt: Verlustfunktion und Oberfläche stehen jetzt an zweiter Stelle. Die kurzen inhaltlichen Punkte sind Pflicht. Das Vereinheitlichen der Begriffe im ganzen Text und das Verschieben in den Anhang stehen hinter der Pflicht, weil sie viel Zeit kosten und Verweise brechen können.
