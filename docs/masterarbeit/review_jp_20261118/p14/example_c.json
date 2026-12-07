@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "sections": [
+    {
+      "path": "musik/03 - FALLING.flac",
+      "sha256": "97e8ba4811d1d25085a660b4a66c75b0233523311d3caa550be19bb53018ef94",
+      "start_seconds": 44.418,
+      "end_seconds": 70.418
+    },
+    {
+      "path": "musik/07 - BREATH_LESS.flac",
+      "sha256": "acc1e30d0698b39b23add02b3806648c74eecc937d7c27a933e33266153c5c99",
+      "start_seconds": 36.035,
+      "end_seconds": 97.098
+    },
+    {
+      "path": "musik/08 - WAKE UP.flac",
+      "sha256": "aa577bc421b237d68e9683e0f993628eb0e7881249d7beb88f75b236f31f8121",
+      "start_seconds": 15.787,
+      "end_seconds": 41.787
+    }
+  ],
+  "edges": [
+    {
+      "source_seconds": 60.41832199546485,
+      "target_seconds": 45.03510204081633,
+      "bars": 2,
+      "renderer": "equal_power"
+    },
+    {
+      "source_seconds": 87.09804988662131,
+      "target_seconds": 24.787301587301588,
+      "bars": 1,
+      "renderer": "simple"
+    }
+  ]
+}

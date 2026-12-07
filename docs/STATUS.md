@@ -1,3 +1,39 @@
+# 07.12.2026 – Abgabefassung in Git
+
+Der Thesis-Verweis im Hauptrepository führt auf `60ee9ff`. Aus diesem Commit lassen sich alle 83 Seiten der [geprüften Abgabefassung](../output/thesis_abgabe_20261207_b2/CGThesis.pdf) reproduzieren. Die Pläne der Mashups B und C stehen mit der Prüfdokumentation im Hauptrepository. Von den fünf Abgabeschritten der Betreuung bleibt die Rückmeldung einer projektfremden Person zur [Leseprobe](../output/thesis_abgabe_20261207_b2/Leseprobe.pdf) offen. [Commitprüfung](Bemerkungen.md#07122026--abgabefassung-aus-dem-thesis-commit)
+
+# 07.12.2026 – Nachweis zur Arbeitsliste der Betreuung
+
+Die aktuelle Arbeitsfassung erfüllt die fachlichen Pflichtpunkte A1–A5 aus `b2a83fe` und `447200c`. Alle 458 Tests bestanden im frischen Checkout. Der Neusatz entspricht auf allen 83 Seiten der Abgabefassung. Die optional vorgeschlagenen drei Zahlen je Absatz werden in Kapitel 5 vereinzelt überschritten. Von den fünf Abgabeschritten fehlen die Rückmeldung einer projektfremden Person und die Autor-Commits in Thesis und Hauptrepository. Der eingecheckte Thesis-Verweis steht auf `f9aca6b`. [Prüfung nach Arbeitspunkten](Bemerkungen.md#07122026--nachweis-am-aktuellen-arbeitsbaum-zu-b2a83fe-und-447200c)
+
+# 07.12.2026 – Beide B2-Restpunkte im Neusatz geprüft
+
+Die [aktuelle Masterarbeit](../output/thesis_abgabe_20261207_b2/CGThesis.pdf) beschreibt die Modellwahl und die gemessene Trefferquote in getrennten Absätzen. Tabelle 4.2 vergleicht die vier Controller nach ihren Mischparametern, Renderern, Trainingszielen und Fensterlängen. Alle acht veränderten PDF-Seiten wurden gesichtet. Für die Abgabe fehlen die Rückmeldung zur [Leseprobe](../output/thesis_abgabe_20261207_b2/Leseprobe.pdf) und die beiden Autor-Commits. [Prüfjournal](Bemerkungen.md#07122026--b2-in-kapitel-5-und-tabelle-42-abgeschlossen)
+
+# 07.12.2026 – Schlussprüfung der Betreuungsrückmeldung
+
+Die korrigierte Masterarbeit im Arbeitsbaum erfüllt die inhaltlichen Pflichtpunkte A1–A5. Alle 458 Tests bestanden im frischen Checkout. Der Neusatz stimmt auf allen 83 Seiten mit der Abgabefassung überein. Bei der optionalen Redaktion B2 bleiben einzelne Zahlenketten und Statusangaben in Tabelle 4.2. Die projektfremde Drei-Satz-Leseprobe und die beiden Autor-Commits stehen aus. [Prüfung nach Arbeitspunkten](Bemerkungen.md#07122026--schlussprüfung-der-beiden-betreuungscommits-am-korrigierten-manuskript)
+
+# 07.12.2026 – A5.5, A1 und B2 korrigiert und geprüft
+
+Die [aktuelle Masterarbeit](../output/thesis_abgabe_20261207_korrigiert/CGThesis.pdf) erklärt den CPU- und CUDA-Modus der festen Trainer sowie die einzeln analysierten Viertaktausschnitte. Tabelle 5.5 zeigt die Angaben aus den zehn abgegebenen Sitzungen. Die korrigierten Ergebnisse und alle 300 internen PDF-Verweise sind geprüft. Ausstehend sind die [projektfremde Leseprobe](../output/thesis_abgabe_20261207_korrigiert/Leseprobe.pdf) und die beiden Autor-Commits. [Prüfjournal](Bemerkungen.md#07122026--prüfung-der-korrekturen-zu-a55-a1-und-b2)
+
+# 07.12.2026 – Gegenprüfung der beiden Betreuungscommits
+
+Alle 458 Tests im frischen Checkout bestanden. Die 83 Seiten der neu gebauten Arbeitsfassung und alle drei Beispiel-Mashups stimmen mit der geprüften Abgabefassung überein. In Kapitel 4 fehlt bei A5.5 die Unterscheidung zwischen strengem CPU-Determinismus und CUDA-Warnmodus. Redaktionelle Reststellen betreffen das Modellkürzel im Fazit und die Projektsprache in Tabelle 4.1. Die projektfremde Leseprobe und die beiden Autor-Commits mit aktualisiertem Thesis-Verweis stehen aus. [Prüfung aller A- und B-Punkte](Bemerkungen.md#07122026--verifikation-von-b2a83fe-und-447200c)
+
+# 07.12.2026 – Abgabefassung nach der Schlusskorrektur
+
+Die [Masterarbeit mit 83 Seiten](../output/thesis_abgabe_20261207/CGThesis.pdf) verweist in der Einleitung auf die Systemübersicht und erklärt, welche Taktraster die Suche im Editor akzeptiert. Kapitel 5 stellt Stellenwahl, harte Schnitte und Sensitivitätsrechnungen in Tabellen gegenüber. Alle 23 nummerierten Abbildungen und Tabellen haben einen Textverweis. Alle 458 Softwaretests bestanden im frischen Checkout. Für die Abgabe stehen die Leseprobe mit einer projektfremden Person und die beiden Commits des Autors aus. [Prüfprotokoll](Bemerkungen.md#07122026--schlussfassung-nach-b2-b3-und-b7)
+
+# 07.12.2026 – Nachprüfung der Betreuungsrückmeldung
+
+Die aktuelle Arbeitskopie baut mit 81 Seiten. Alle 458 Tests im frischen Checkout bestanden. Beide neuen Mashups und ihre Manifeste ließen sich bytegleich reproduzieren. Vor der Abgabe fehlen im Manuskript der Verweis auf Abbildung 1.1 und eine Präzisierung der GUI-Suche für reine BPM-Raster. Einzelne Wiederholungen, Begriffe und Überschriften sind noch uneinheitlich. Die projektfremde Leseprobe und die beiden Autor-Commits stehen aus. [Abgleich aller A- und B-Punkte](Bemerkungen.md#07122026--nachprüfung-der-betreuungscommits-am-arbeitsbaum)
+
+# 07.12.2026 – Betreuungsfeedback in der Masterarbeit umgesetzt
+
+Die [geprüfte Masterarbeit](../output/thesis_revision_20261207/CGThesis.pdf) trägt beide angemeldeten Titel. Sie zeigt den Editor, erklärt die Verlustfunktion an einem gerenderten Beispiel und beschreibt die Herkunft aller zehn ausgewerteten Hörsitzungen. Zwei neue Drei-Song-Exporte ergänzen das erste Beispiel. Die 81-seitige PDF und alle 458 Softwaretests sind geprüft. Die menschliche Leseprobe und die Commits des Autors stehen aus. Der Korrekturaufwand und die Nutzbarkeit für Tanz bleiben empirisch offen. [Arbeitsliste](../review_jp/RUECKMELDUNG_20261207.md) · [Prüfjournal](Bemerkungen.md#07122026--umsetzung-der-letzten-beiden-betreuungscommits)
+
 # 05.12.2026 – Erneuter P16-Gesamtaudit
 
 Die deskriptive Schlussauswertung, der vollständige Drei-Song-Export und der 76-seitige Thesisbuild sind reproduziert. Für F bleiben zwei neue Korrekturen am P10-Sichtungsmaterial und an einer Kausalformulierung in § 5.6. Die Betreuungsentscheidung und persönliche Hör- und Bediennachweise sind weiter offen. [Aktuelles Audit](REVIEW_JP_ABSCHLUSSAUDIT.md#gesamturteil-am-aktuellen-arbeitsbaum) · [Prüfjournal](Bemerkungen.md#05122026--frischer-p16-gesamtaudit-am-aktuellen-arbeitsbaum)

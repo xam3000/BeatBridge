@@ -1,5 +1,25 @@
 # Review JP – Umsetzungsplan und Übergabe
 
+## Abnahme der Korrekturen zu A5.5, A1 und B2
+
+Die drei Manuskriptbefunde der Gegenprüfung sind geschlossen. Für die Abgabe stehen die projektfremde Drei-Satz-Leseprobe sowie die Commits des Autors für Thesis und Hauptrepository aus. [Abgabefassung](../output/thesis_abgabe_20261207_korrigiert/CGThesis.pdf) · [Leseprobe](../output/thesis_abgabe_20261207_korrigiert/Leseprobe.pdf) · [Prüfjournal](Bemerkungen.md#07122026--prüfung-der-korrekturen-zu-a55-a1-und-b2)
+
+## Gegenprüfung der Arbeitsliste vom 7. Dezember 2026
+
+Die aktuelle Arbeitskopie erfüllt die technischen Abgabeschritte 1–3. Vor der Abgabe ist die Beschreibung der festen Trainer in A5.5 zu präzisieren. Auf CPU erzwingen sie deterministische Algorithmen, auf CUDA ist der Warnmodus aktiv. Das Fazit verwendet „MERT“ ohne Erläuterung im Kapitel. Zu B2 sind einzelne Formulierungen aus dem Projektjournal und Zahlenreihen übrig. Leseprobe und beide Autor-Commits stehen weiterhin aus. [Prüfung nach Arbeitspunkten](Bemerkungen.md#07122026--verifikation-von-b2a83fe-und-447200c)
+
+## Schlusskorrektur vom 7. Dezember 2026
+
+Die beiden Textbefunde aus der Nachprüfung und die redaktionellen Restpunkte B2, B3 und B7 sind in der [Abgabefassung](../output/thesis_abgabe_20261207/CGThesis.pdf) umgesetzt. Abschnitt 1.1 führt Abbildung 1.1 ein. Methoden- und Implementierungskapitel beschreiben die Rasterprüfung für die interaktive Suche. Der Zahlenabgleich umfasst die neuen Tabellen 5.6 und 5.8. Für die Abgabe bleiben die projektfremde Leseprobe und die beiden Commits des Autors. [Prüfjournal](Bemerkungen.md#07122026--schlussfassung-nach-b2-b3-und-b7)
+
+## Nachprüfung der Übergabe vom 7. Dezember 2026
+
+Die [Abnahme Punkt für Punkt](Bemerkungen.md#07122026--nachprüfung-der-betreuungscommits-am-arbeitsbaum) präzisiert die folgende Übergabe. Im Manuskript die GUI-Suche in A5.4 auf geschätzte Takte mit beobachteten Beats eingrenzen und die Systemübersicht im Einleitungstext aufrufen. Redaktionelle Reststellen betreffen B2, B3 und die Überschriftenschreibung aus B7. Ausstehende Abgabeschritte des Autors sind die Leseprobe mit einer projektfremden Person sowie die Commits mit allen neuen Abbildungen, den beiden zusätzlichen Plänen und dem aktualisierten Thesis-Gitlink.
+
+## Übergabe der Manuskriptfassung vom 7. Dezember 2026
+
+Die [Betreuungsrückmeldung vom 7.12.](../review_jp/RUECKMELDUNG_20261207.md) hat Vorrang vor den folgenden historischen Aufträgen. A1–A5 sind im Manuskript umgesetzt. Die Ergänzungen B1–B8 umfassen zwei Ergebnisgrafiken, die redaktionelle Straffung, ergänzte Methodendaten, die Quellenprüfung und zwei weitere technische Mashup-Exporte. F16-8 ist in der Ergebniseinordnung korrigiert. Die Entscheidung der Betreuung zum Umfang steht in Abschnitt 1 der Rückmeldung. Für die Abgabe stehen die menschliche Leseprobe und die beiden Autor-Commits aus. [Geprüfte PDF](../output/thesis_revision_20261207/CGThesis.pdf) · [Prüfläufe und offene empirische Fragen](Bemerkungen.md#07122026--umsetzung-der-letzten-beiden-betreuungscommits)
+
 ## Übergabe aus dem frischen P16-Gesamtaudit am 5. Dezember 2026
 
 **Nächster Auftrag ist F.** Neun der zehn Modellclips im historischen P10-Sichtungspaket gehören zu anderen Cues als den Erstplätzen des isolierten Studienkopfs (F16-7). § 5.6 schreibt die Differenz der Kosinusreferenzen zu eng einer Rechenoperation zu (F16-8). Die Endstudie verwendete bei allen sieben Paaren den vorgesehenen Kopf. Die 13 P12-Berichtsdateien und der vollständige P14-Export sind bytegleich reproduziert. F16-2 und F16-6 bleiben extern bzw. persönlich offen. [Aktuelles Urteil und Abnahmekriterien](REVIEW_JP_ABSCHLUSSAUDIT.md#gesamturteil-am-aktuellen-arbeitsbaum)

@@ -1,5 +1,36 @@
 # BeatBridge thesis review
 
+## 7 December 2026 · Both remaining B2 edits verified
+
+Table 4.2 describes the mixing controls, renderer, objective and window length for each controller. Section 5.5 explains how the model for the listening study was chosen, then reports its performance on the validation recordings in a separate paragraph. Both passages were checked in the final PDF. [Verification record](docs/Bemerkungen.md#07122026--b2-in-kapitel-5-und-tabelle-42-abgeschlossen)
+
+## 7 December 2026 · Optional editing before submission
+
+The abstracts, introduction and conclusion meet the manuscript requirements in A1. The outside reader's three-sentence account is still pending. Two examples remain under B2. In Chapter 5, line 158 combines the study seed, selected epoch, retrieval accuracy and mean reciprocal rank in one paragraph. Table 4.2 repeats “Real local run” under “Status”. The training results in Table 5.1 already identify the four runs. [Verification record](docs/Bemerkungen.md#07122026--schlussprüfung-der-beiden-betreuungscommits-am-korrigierten-manuskript)
+
+## 7 December 2026 · Conclusion and listening sample
+
+Chapter 7 explains what the pretrained music model does with each four-bar excerpt and gives both results in words. Table 4.1 describes how each component was used. Table 5.5 reports listening location and experience for the ten submitted sessions. The abstract, introduction and conclusion are ready for a reader unfamiliar with the project. [Verification record](docs/Bemerkungen.md#07122026--prüfung-der-korrekturen-zu-a55-a1-und-b2)
+
+## 7 December 2026 · Reading the conclusion on its own
+
+The conclusion opens with the listening result and drops the former contrast symbols. A reader starting here still encounters “isolated MERT windows” in its second paragraph without a description of the pretrained music model. Table 4.1 also addresses a repository reader with the heading “Strongest evidence in this checkout”. The reading by someone unfamiliar with the project is still pending. [Verification record](docs/Bemerkungen.md#07122026--verifikation-von-b2a83fe-und-447200c)
+
+## 7 December 2026 · Final manuscript
+
+Section 1.1 now directs readers to Figure 1.1 when it introduces the two routes through the system. The methods distinguish the mixing interval from the longer playback interval required for a listening rating. Chapter 5 puts the cue comparisons and sensitivity estimates in Tables 5.6 and 5.8. The tables, figures and prose use the same names for cue selection and curve fitting. Chapter and section headings use title case throughout. A reader unfamiliar with the project still needs to read the abstracts, introduction and conclusion. [Verification record](docs/Bemerkungen.md#07122026--schlussfassung-nach-b2-b3-und-b7)
+
+## 7 December 2026 · Review of the revised manuscript
+
+The abstracts now introduce the dance-editing problem, the introduction explains why the listening study used a curve fitted to each passage, and the conclusion opens with what listeners preferred. Chapter 5 explains the controller comparisons in words. The requested reading by someone unfamiliar with the project is still pending. [Verification record](docs/Bemerkungen.md#07122026--nachprüfung-der-betreuungscommits-am-arbeitsbaum)
+
+- Section 1.1 includes Figure 1.1 without referring to it in the prose. Refer readers to the two routes in the diagram when first distinguishing cue selection from rendering.
+- In `03_mainPart.tex`, lines 277 and 351 both explain the limits of the proxy for perceived quality. In `05_results.tex`, line 130 still combines several estimates, interval limits and sampling counts in one paragraph.
+- Within the listening results, `05_results.tex` calls the same fitted condition “direct” in Table 5.6 and “per-transition fit” in the sensitivity analysis. The chapter also uses “direct per-cue optimisation”. Use one name in the table and prose.
+- Section headings in Chapter 2 now use title case. Subsection headings in Chapter 4 still mix sentence case and title case, including “Tempo at the selected cues” and “Editing and Exporting a Mashup”.
+
+## Review of the November manuscript
+
 Manuscript reviewed on 30 November 2026 at Overleaf revision `5402783`. Reading order from `overleaf/CGThesis.tex` is title metadata, German summary, English abstract, Chapters 1–7, bibliography, and Appendix A. Source locations below refer to that revision.
 
 ## 1. Executive Structural Assessment

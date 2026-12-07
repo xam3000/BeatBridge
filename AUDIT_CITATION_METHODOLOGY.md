@@ -1,5 +1,29 @@
 # Audit von Zitaten, Ergebniszahlen und Methodik der BeatBridge-Thesis
 
+## 7. Dezember 2026 · Zahlenabgleich am korrigierten Neusatz
+
+Die Tabellenwerte für den Hörversuch, die Controller und die Fortsetzungsaufgabe stimmen mit den Ergebnisdateien überein. Alle 31 zitierten Einträge stehen im gesetzten Literaturverzeichnis. Für die Einordnung der zehn Abgaben dokumentiert der Methodenteil die nachträglich zugelassenen Pilotsitzungen und die Entblindung. [Prüfprotokoll](docs/Bemerkungen.md#07122026--schlussprüfung-der-beiden-betreuungscommits-am-korrigierten-manuskript)
+
+## 7. Dezember 2026 · Abnahme von A5.5
+
+Die Beschreibung auf Druckseite 36 stimmt mit den CPU- und CUDA-Pfaden der festen Trainer überein. Drei gezielte Testläufe bestätigen den beobachteten PyTorch-Modus. Auch die Ergebniswerte im Fazit und alle vier Profilhäufigkeiten in Tabelle 5.5 sind am Neusatz nachgerechnet. [Prüfprotokoll](docs/Bemerkungen.md#07122026--prüfung-der-korrekturen-zu-a55-a1-und-b2)
+
+## 7. Dezember 2026 · Gerätebedingung in A5.5
+
+**[MINOR]** Kapitel 4, Zeile 311, beschreibt für die beiden festen Trainer einen allgemeinen Warnmodus. Im allgemeinen und im Vocal-Trainer hängt `warn_only` vom Gerät ab. Zwei CPU-Trainingsläufe bestätigten den strikten Modus, ein CUDA-Lauf den Warnmodus. Die Hörversuchs- und Controllerwerte sind erneut aus den Ergebnisdateien bestätigt. [Prüfprotokoll](docs/Bemerkungen.md#07122026--verifikation-von-b2a83fe-und-447200c)
+
+## 7. Dezember 2026 · Schlussprüfung der Abgabefassung
+
+Der A5.4-Befund ist geschlossen. Bei identischen Zeitpositionen ließ der Suchpfad 625 von 625 Kandidaten aus erkannten Beats zu. Stammen die Positionen allein aus dem BPM-Wert, verwarf er alle 625. Die [Abgabefassung](output/thesis_abgabe_20261207/CGThesis.pdf) beschreibt beide Fälle. Tabellen 5.6 und 5.8 stimmen mit den Paarmitteln, den Bootstrap-Intervallen, den harten Schnitten und den sitzungsweisen Neuberechnungen überein. Alle 31 zitierten Einträge stehen im Literaturverzeichnis. [Prüffragen und Ergebnisse](docs/Bemerkungen.md#07122026--schlussfassung-nach-b2-b3-und-b7)
+
+## 7. Dezember 2026 · Nachprüfung der Betreuungsrückmeldung
+
+Der Neubau enthält alle 31 zitierten Literaturquellen. Die 35 Controllerwerte, neun Retrieval-Werte und acht Hörstudien-Schätzwerte mit ihren 16 Intervallgrenzen stimmen mit den Ergebnisdateien überein. Für die Quellenfrage aus B7 bestätigt die Zeitschriftenfassung von Zehren et al. auf Druckseite 72 den Datensatzumfang von 150 Tracks. [Prüfprotokoll und Umfang des Abgleichs](docs/Bemerkungen.md#07122026--nachprüfung-der-betreuungscommits-am-arbeitsbaum) · [Zehren et al.](https://umu.diva-portal.org/smash/get/diva2%3A1811100/FULLTEXT02.pdf#page=7)
+
+**[MINOR] A5.4, geschätzte Raster.** Die Beschreibung in `04_implementation.tex`, Zeile 400, lässt eine für Nutzer relevante Bedingung aus. Ein synthetischer Vergleich im Suchpfad des Editors ergab 625 zulässige Stellenpaare bei aus beobachteten Beats geschätzten Takten. Mit identischen Zeitpositionen und Rasterherkunft allein aus BPM verwarf der anschließende Filter alle 625. Die gleiche Präzisierung betrifft Zeile 87 und `03_mainPart.tex`, Zeile 90.
+
+## Audit der Novemberfassung
+
 **Prüfstand 30. November 2026.** Grundlage ist das englischsprachige Manuskript `overleaf/CGThesis.tex` im Overleaf-Stand `5402783f6846`. Die Belege stammen aus dem lokalen BeatBridge-Arbeitsstand mit Git-Basis `94d112606270`, einschließlich der dokumentierten Institutsprobe. Fundstellen mit bloßem Kapitelnamen beziehen sich auf `overleaf/chapters/`.
 
 ## 1. Zusammenfassung

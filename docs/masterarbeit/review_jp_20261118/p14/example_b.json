@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "sections": [
+    {
+      "path": "musik/01 - LESS_IS_MORE.flac",
+      "sha256": "94bb39c0d75c90ef641e79b758f7672fcfaf13bd972201f83a72f9abff9f45a9",
+      "start_seconds": 48.412,
+      "end_seconds": 74.412
+    },
+    {
+      "path": "musik/02 - ASCENSION.flac",
+      "sha256": "d5a699b44407a77ad9564e1f455e8968c69ccb4c0a174ecd80ea205bcf7d140e",
+      "start_seconds": 36.023,
+      "end_seconds": 70.024
+    },
+    {
+      "path": "musik/05 - HELP_LESS.flac",
+      "sha256": "431bf6278ffa2d3415e9dcb0f577ffe272859deca65df8efa717965ebfe2d57d",
+      "start_seconds": 16.53,
+      "end_seconds": 42.53
+    }
+  ],
+  "edges": [
+    {
+      "source_seconds": 64.41215419501134,
+      "target_seconds": 45.023492063492064,
+      "bars": 1,
+      "renderer": "fade"
+    },
+    {
+      "source_seconds": 60.02358276643991,
+      "target_seconds": 25.530340136054424,
+      "bars": 4,
+      "renderer": "equal_power"
+    }
+  ]
+}
