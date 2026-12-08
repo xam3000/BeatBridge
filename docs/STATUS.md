@@ -1,3 +1,7 @@
+# 08.12.2026 – Datensätze und Auswertungsgrößen im Überblick
+
+Tabelle 5.1 im veröffentlichten Overleaf-Stand `2c3a58c` führt die Daten der Controller, des Fortsetzungsrankers, der Kandidatenprüfung und der Hörstudie mit ihren jeweiligen Zähleinheiten zusammen. Die Pipeline verwendet kapitelübergreifend „Evaluate transitions“. [Masterarbeit](../output/thesis_overleaf_20261208_r12/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--datensatzübersicht-und-begriffe-für-übergänge)
+
 # 08.12.2026 – Hörstudie mit Stimulusübersicht und Playeransicht
 
 Die Fassung `129d96e` nennt die zehn abgeschlossenen Sitzungen zu Beginn der Hörstudie. Tabelle 3.3 zeigt die sieben Varianten je Songpaar. Abbildung 3.3 zeigt die anonyme Bewertungsoberfläche. Methodik und Implementierung erläutern die beiden Beat-Matcher und die Grenzen der historischen Zuordnung. [Masterarbeit](../output/thesis_overleaf_20261208_r11/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--hörmaterial-stichprobe-und-beat-matcher)
