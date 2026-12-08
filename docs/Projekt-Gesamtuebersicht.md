@@ -1,5 +1,7 @@
 # Machine Re-Mix / BeatBridge – Projekt-Gesamtübersicht
 
+**Hörstudienexport vom 8. Dezember.** Overleaf `da1448a` berichtet 18 Starts und elf abgeschlossene Sitzungen. Sie lieferten auf sieben Songpaaren 462 Bewertungen für Überblendungen und 77 für harte Schnitte. Eine der elf Abgaben ging nach dem vorgesehenen Endtag ein. Die Paarergebnisse und beide Hörgrafiken wurden mit dem neuen Export abgeglichen. [Aktuelle Masterarbeit](../output/thesis_overleaf_20261208_r20/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--neue-hörstudiendaten-und-abschluss-der-redaktionellen-todos)
+
 **Veröffentlichter Overleaf-Stand vom 8. Dezember.** In `96855e6` zeigt die Einführung den Weg von der Audioanalyse über Cue-Wahl und Mischung bis zur Bewertung. Die Hauptkapitel greifen diese Schritte in einer kompakten Grafik wieder auf. [Masterarbeit](../output/thesis_overleaf_20261208_r8/CGThesis.pdf) · [Prüfjournal und offene Kommentare](Bemerkungen.md#08122026--veröffentlichung-des-overleaf-stands-96855e6)
 
 **Arbeitsfassung bis 68439e2.** Die [aktuelle Masterarbeit](../output/thesis_overleaf_20261208_r7/CGThesis.pdf) beschreibt, welche Analyseinformationen für das Controllertraining vorlagen. Die Prüfung umfasst Quelle und Ziel in allen Trainings- und Validierungsdateien beider erweiterten Datensätze. [Prüfjournal](Bemerkungen.md#08122026--fehlende-analysen-in-den-controller-daten)

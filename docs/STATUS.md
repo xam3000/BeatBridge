@@ -1,3 +1,7 @@
+# 08.12.2026 – Neue Hörstudiendaten und Abschluss der redaktionellen TODOs
+
+Der veröffentlichte Overleaf-Stand `da1448a` berücksichtigt elf abgeschlossene Hörsitzungen bei 18 Starts. Eingeschlossen ist die verspätete Abgabe vom 6. Dezember. Alle ausformulierten redaktionellen TODOs der Kommentarserie sind umgesetzt. Die empirische Prüfung im Tanzeinsatz und die externe Leseprobe bleiben offen. [Masterarbeit](../output/thesis_overleaf_20261208_r20/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--neue-hörstudiendaten-und-abschluss-der-redaktionellen-todos)
+
 # 08.12.2026 – Verständliche Begriffe für Audioanalyse und Datensatzprüfung
 
 Overleaf `9c7230f` erklärt Rasterabgleich, Datensatzprüfung und Herkunft der Ergebniswerte in Kapitel 4. Für den neuen Kommentar zur Aktualisierung der Hörstudie fehlt der im Kommentar genannte neuere Datenbankabzug. [Masterarbeit](../output/thesis_overleaf_20261208_r19/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--verständliche-begriffe-für-audioanalyse-und-datensatzprüfung)
