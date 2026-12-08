@@ -1,5 +1,17 @@
 # Machine Re-Mix / BeatBridge – Projekt-Gesamtübersicht
 
+**Veröffentlichter Overleaf-Stand vom 8. Dezember.** In `96855e6` zeigt die Einführung den Weg von der Audioanalyse über Cue-Wahl und Mischung bis zur Bewertung. Die Hauptkapitel greifen diese Schritte in einer kompakten Grafik wieder auf. [Masterarbeit](../output/thesis_overleaf_20261208_r8/CGThesis.pdf) · [Prüfjournal und offene Kommentare](Bemerkungen.md#08122026--veröffentlichung-des-overleaf-stands-96855e6)
+
+**Arbeitsfassung bis 68439e2.** Die [aktuelle Masterarbeit](../output/thesis_overleaf_20261208_r7/CGThesis.pdf) beschreibt, welche Analyseinformationen für das Controllertraining vorlagen. Die Prüfung umfasst Quelle und Ziel in allen Trainings- und Validierungsdateien beider erweiterten Datensätze. [Prüfjournal](Bemerkungen.md#08122026--fehlende-analysen-in-den-controller-daten)
+
+**Arbeitsfassung bis 7838713.** Die [aktuelle PDF](../output/thesis_overleaf_20261208_r6/CGThesis.pdf) beschreibt die Audioanalyse einschließlich des Forschungswerkzeugs von zplane und erklärt, wie aus Audiosignalen die Eingaben der Controller entstehen. [Prüfjournal](Bemerkungen.md#08122026--merkmalseingaben-und-einordnung-des-vorversuchs)
+
+**Methodenkapitel vom 8. Dezember.** Die [aktuelle Arbeitsfassung](../output/thesis_overleaf_20261208_r4/CGThesis.pdf) führt mit einer gezeichneten Überblendung in den Methodenteil ein, erklärt den Renderer anhand der Audiosignale und belegt die Zusammensetzung der Hardstyle-Datensätze. [Prüfjournal](Bemerkungen.md#08122026--methodeneinstieg-und-herkunft-des-hardstyle-korpus)
+
+**Ergänzung am 8. Dezember.** In der [weiteren Arbeitsfassung](../output/thesis_overleaf_20261208_r2/CGThesis.pdf) stehen Versuchsaufbau und Begründung der Mischkurven bei den Forschungsfragen. Abschnitt 1.4 benennt den Hardstyle-Schwerpunkt. [Abnahme der Folgekommentare](Bemerkungen.md#08122026--weitere-kommentare-zu-hörstudie-hardstyle-und-terminologie)
+
+**Arbeitsfassung vom 8. Dezember.** Die [aktuelle Masterarbeit](../output/thesis_overleaf_20261208_r1/CGThesis.pdf) berücksichtigt sechs Kommentare aus Overleaf. Sie erklärt die Wahl der Übergangsstellen, die Mischverfahren im Editor und den Vergleich im Hörversuch. Der deutsche Wortlaut der Aufgabenstellung steht bei der Diskussion ihres Umfangs. [Abnahme des Neusatzes](Bemerkungen.md#08122026--sechs-kommentare-aus-overleaf-commit-1921c67)
+
 **Abgabefassung nach B2, 7. Dezember.** Die [aktuelle Masterarbeit](../output/thesis_abgabe_20261207_b2/CGThesis.pdf) enthält die überarbeitete Controller-Tabelle und das separat ausgewiesene Validierungsergebnis des für die Hörstudie gewählten Modells. Die 83 Seiten und alle internen PDF-Verweise sind geprüft. [Prüfjournal](Bemerkungen.md#07122026--b2-in-kapitel-5-und-tabelle-42-abgeschlossen)
 
 **Geprüfte Abgabefassung vom 7. Dezember.** Die [aktuelle PDF](../output/thesis_abgabe_20261207_korrigiert/CGThesis.pdf) enthält die fachliche Präzisierung zum Training, das überarbeitete Fazit und die Stichprobenbeschreibung in Tabelle 5.5. Für die projektfremde Rückmeldung gibt es einen [achtseitigen Auszug](../output/thesis_abgabe_20261207_korrigiert/Leseprobe.pdf). [Abnahme von A5.5, A1 und B2](Bemerkungen.md#07122026--prüfung-der-korrekturen-zu-a55-a1-und-b2)

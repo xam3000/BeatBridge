@@ -1,3 +1,35 @@
+# 08.12.2026 – Manuskript auf Overleaf veröffentlicht
+
+Overleaf-Commit `96855e6` enthält die überarbeitete Masterarbeit mit der Pipelineübersicht und den Kapitelmarkierungen. Die PDF-Abnahme bestand. Bei Beendigung der Überwachung blieben in Kapitel 3 sechs ausformulierte TODOs und ein leerer Kommentar offen. [Masterarbeit](../output/thesis_overleaf_20261208_r8/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--veröffentlichung-des-overleaf-stands-96855e6)
+
+# 08.12.2026 – Fehlende Phrasenanalyse in den Controller-Daten erklärt
+
+Die [Arbeitsfassung bis 68439e2](../output/thesis_overleaf_20261208_r7/CGThesis.pdf) erklärt die Gültigkeitsflags anhand der Daten. In den Trainings- und Validierungsschritten beider erweiterten Sammlungen waren Audio- und Gesangsmerkmale verfügbar. Für musikalische Phrasengrenzen lagen keine verifizierten Angaben vor. [Prüfjournal](Bemerkungen.md#08122026--fehlende-analysen-in-den-controller-daten)
+
+# 08.12.2026 – Merkmale und ältere Vorversuche eingeordnet
+
+Die [aktuelle Masterarbeit](../output/thesis_overleaf_20261208_r6/CGThesis.pdf) führt von einem Beispielmerkmal zur Extraktion und zum vollständigen Kanalverzeichnis. Der Methodenteil unterscheidet die Gesangsschätzung für die Merkmalsberechnung von der für das gerenderte Audio. Der synthetische Vorversuch steht im Anhang. Bearbeitet sind die ausformulierten Kommentare bis `7838713`. [Prüfjournal](Bemerkungen.md#08122026--merkmalseingaben-und-einordnung-des-vorversuchs)
+
+# 08.12.2026 – Beat-Analyse und Zeitdehnung präzisiert
+
+Die [Arbeitsfassung bis 4fbe744](../output/thesis_overleaf_20261208_r5/CGThesis.pdf) erklärt die niedrigere Abtastrate beim Training, die Bereitstellung von aufTAKT durch zplane und die technische Prüfung der Takterkennung. Die Rasterzuordnung stammt von BeatBridge. Rubber Band passt die Dauer einer Passage an, während ihre Tonhöhe erhalten bleibt. Alle 302 internen Links sind geprüft. [Prüfjournal](Bemerkungen.md#08122026--musiksammlung-takterkennung-und-tempoanpassung)
+
+# 08.12.2026 – Übergangsskizze und Korpusbeschreibung überarbeitet
+
+Die [Arbeitsfassung bis 0dae09e](../output/thesis_overleaf_20261208_r4/CGThesis.pdf) zeigt den Übergang von A nach B auf der ersten Seite des Methodenkapitels. Ein Vier-Takt-Beispiel erklärt die Controller-Eingaben und den Renderer. Abschnitt 3.3 benennt die Hardstyle-Sammlungen und beschreibt, wie die Aufnahmen zu Trainingsbeispielen wurden. Alle ausformulierten Hinweise sind bearbeitet. Ein leerer Marker bei Abschnitt 3.1 bleibt offen. [Prüfjournal](Bemerkungen.md#08122026--methodeneinstieg-und-herkunft-des-hardstyle-korpus)
+
+# 08.12.2026 – Eigene Cue-Paare in Kapitel 2 erklärt
+
+Die [Arbeitsfassung nach der dritten Kommentarrunde](../output/thesis_overleaf_20261208_r3/CGThesis.pdf) beschreibt die Herkunft der Cue-Paare und verweist auf die Konstruktion aus den analysierten Taktgrenzen. Alle 301 internen PDF-Verweise funktionieren. Die eingegangenen Kommentare bis `e761d8d` sind gesichtet. [Prüfjournal](Bemerkungen.md#08122026--herkunft-der-cue-paare-und-satzbau)
+
+# 08.12.2026 – Folgekommentare bis e9c2435 umgesetzt
+
+Die [aktuelle Masterarbeit](../output/thesis_overleaf_20261208_r2/CGThesis.pdf) begründet die direkt angepasste Kurve beim Hörversuch, nennt Hardstyle als Schwerpunkt und führt die Fachbegriffe anhand eines Übergangs ein. Die drei neuen Kommentare sind im Arbeitsbaum umgesetzt und gegengelesen. [Prüfjournal](Bemerkungen.md#08122026--weitere-kommentare-zu-hörstudie-hardstyle-und-terminologie)
+
+# 08.12.2026 – Sechs Overleaf-Kommentare lokal umgesetzt
+
+Die [überarbeitete Masterarbeit](../output/thesis_overleaf_20261208_r1/CGThesis.pdf) erklärt beide Wege in Abbildung 1.1 und beschreibt in beiden Kurzfassungen die im Hörversuch direkt optimierte Überblendung. Die Einleitung übersetzt die Forschungsfrage, Abschnitt 6.5 enthält den deutschen Originalwortlaut. Der Neusatz aus dem lokalen Arbeitsbaum auf Basis von `1921c67` hat 83 Seiten und 300 geprüfte interne Links. Die Rückmeldung einer projektfremden Person zur [Leseprobe](../output/thesis_overleaf_20261208_r1/Leseprobe.pdf) steht aus. [Prüfjournal](Bemerkungen.md#08122026--sechs-kommentare-aus-overleaf-commit-1921c67)
+
 # 07.12.2026 – Abgabefassung in Git
 
 Der Thesis-Verweis im Hauptrepository führt auf `60ee9ff`. Aus diesem Commit lassen sich alle 83 Seiten der [geprüften Abgabefassung](../output/thesis_abgabe_20261207_b2/CGThesis.pdf) reproduzieren. Die Pläne der Mashups B und C stehen mit der Prüfdokumentation im Hauptrepository. Von den fünf Abgabeschritten der Betreuung bleibt die Rückmeldung einer projektfremden Person zur [Leseprobe](../output/thesis_abgabe_20261207_b2/Leseprobe.pdf) offen. [Commitprüfung](Bemerkungen.md#07122026--abgabefassung-aus-dem-thesis-commit)

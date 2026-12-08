@@ -1,6 +1,6 @@
 # Externe Binärwerkzeuge
 
-_Aktualisiert am 2. Dezember 2026._
+_Aktualisiert am 8. Dezember 2026._
 
 Diese Datei dokumentiert lokale Binärwerkzeuge, deren Herkunft und Lizenz
 nicht über den Python-Paketmanager reproduziert werden. Eine funktionale
@@ -32,12 +32,15 @@ keinen Herkunfts- oder Lizenzbeleg.
 Die offizielle [zplane-Lizenzseite](https://licensing.zplane.de/licensing)
 führt AUFTAKT als lizenzpflichtiges SDK. Insbesondere wird die akademische
 Lizenz dort als nicht zur Distribution berechtigend beschrieben. Im
-Repository liegt derzeit kein Lizenzvertrag, Herkunftsnachweis oder sonstiger
-Beleg für die Weitergabe dieser Binärdatei. Deshalb gilt:
+Overleaf-Kommentar vom 8. Dezember (`d8de139`) bestätigt die Betreuung, dass
+zplane die ausführbare Datei für diese Forschung bereitgestellt hat. Ein
+Lizenzvertrag, eine genaue Paket- oder Downloadkennung und ein Beleg über
+Weitergaberechte sind im Repository weiterhin nicht hinterlegt.
 
-- exakte Quelle: **unbekannt**,
+- Bereitstellung: **zplane für Forschungszwecke**, laut Betreuung,
+- exaktes Auslieferungspaket: **unbekannt**,
 - konkrete AUFTAKT-Version: **4.2.0**,
-- lokale Nutzungsberechtigung: **nicht im Repository belegt**,
+- dokumentierter Verwendungszweck: **Forschung**, laut Betreuung,
 - Weitergabeberechtigung: **nicht belegt; nicht annehmen**.
 
 Der maschinenlesbare Spiegel steht in
