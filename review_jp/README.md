@@ -2,13 +2,15 @@
 
 Dieser Ordner enthält die Unterlagen des Betreuer-Reviews: Befunde, Plan, Rückmeldungen, Prüfskripte und deren Ergebnisse. Diese Seite ist der Einstieg und wird bei jeder neuen Rückmeldung aktualisiert.
 
-Letzte Aktualisierung: 7. Dezember 2026 mit der Zweitmeinung, dem Abgleich und der überarbeiteten Arbeitsliste bis zur Abgabe am 8.12., Stand `19a3344`, Thesis `f9aca6b`. Letzte vollständige Rückmeldung: 7. Dezember 2026.
+Letzte Aktualisierung: 8. Dezember 2026 mit der Prüfung der Fassung vom 8.12., Stand `dea7991`, Thesis `9c7230f`. Letzte vollständige Rückmeldung: 8. Dezember 2026.
 
 ## Was jetzt gilt
 
 | Frage | Dokument |
 |---|---|
-| Wo stehen wir, und was ist als Nächstes zu tun? | [RUECKMELDUNG_20261207.md](./RUECKMELDUNG_20261207.md) |
+| Wo stehen wir, und was ist als Nächstes zu tun? | [ABNAHME_20261208.md](./ABNAHME_20261208.md): Prüfung der Fassung vom 8.12. auf Lesbarkeit, Ziel und Zwischenschritte; Umsetzung der Kommentare der Betreuung; eine offene Liste |
+| Was wurde an der Fassung vom 7.12. nachgeprüft (Zahlen, Formeln, Abbildungen)? | [ABNAHME_20261207.md](./ABNAHME_20261207.md), Abschnitt 3 |
+| Welche Arbeitsliste lag der Überarbeitung zugrunde? | [RUECKMELDUNG_20261207.md](./RUECKMELDUNG_20261207.md) |
 | Was galt vor und während der Erhebung, welche Entscheidungen hat die Betreuung getroffen? | [RUECKMELDUNG_20261125.md](./RUECKMELDUNG_20261125.md), Abschnitte 9 und 10 |
 | Wo stehen die Belege zur Rückmeldung vom 7.12.? | [PRUEFNOTIZEN_20261206.md](./PRUEFNOTIZEN_20261206.md) |
 | Was hat der zweite Leser gefunden, was wurde übernommen, was abgelehnt, welche Fehler hatte das erste Review? | [zweitmeinung/ABGLEICH_20261207.md](./zweitmeinung/ABGLEICH_20261207.md) |
@@ -32,7 +34,9 @@ Wer neu einsteigt, liest zuerst die neueste Rückmeldung, dann den Aktionsplan. 
 | 06.12.2026 | [RUECKMELDUNG_20261206.md](./RUECKMELDUNG_20261206.md) | `19a3344`, Thesis `f9aca6b` | Arbeitsliste bis zur Abgabe am 8.12.: Entscheidungen der Betreuung vom 6.12., Pflichtpunkte, Lesbarkeit, Material zum Einsetzen (Verlustfunktion, Maßstab der Controller) | Momentaufnahme, ersetzt durch die Rückmeldung vom 7.12. Grundlage der Zweitmeinung. |
 | 06.12.2026 | [PRUEFNOTIZEN_20261206.md](./PRUEFNOTIZEN_20261206.md) | `19a3344`, Thesis `f9aca6b` | Belege zur Rückmeldung vom 6.12.: Nachrechnungen, Abgleich Thesis gegen Code, Abgleich mit der Aufgabenstellung, Lesefassung der Befunde in vier Durchgängen | Beleg. Abschnitte 4 und 8 zur Kohorte durch die Entscheidung vom 6.12. überholt. Am 7.12. berichtigt, siehe Statuszeile. |
 | 07.12.2026 | [zweitmeinung/](./zweitmeinung/) | `19a3344`, Thesis `f9aca6b` | Zweitmeinung eines zweiten Modells: zwei Prompts, Auftrag an die ausführende Session, zwei Antworten (aufbereitet und roh), Laufbericht, [Abgleich](./zweitmeinung/ABGLEICH_20261207.md) | Beleg. Die Antworten sind unverändert. Was davon gilt, steht im Abgleich. |
-| 07.12.2026 | [RUECKMELDUNG_20261207.md](./RUECKMELDUNG_20261207.md) | `19a3344`, Thesis `f9aca6b` | Arbeitsliste bis zur Abgabe am 8.12. nach dem Abgleich: Pflicht A1 bis A5 (Lesbarkeit zuerst), Punkte bei Restzeit B1 bis B8, Material zum Einsetzen, Änderungen gegenüber dem 6.12. | Aktuell. |
+| 07.12.2026 | [RUECKMELDUNG_20261207.md](./RUECKMELDUNG_20261207.md) | `19a3344`, Thesis `f9aca6b` | Arbeitsliste bis zur Abgabe am 8.12. nach dem Abgleich: Pflicht A1 bis A5 (Lesbarkeit zuerst), Punkte bei Restzeit B1 bis B8, Material zum Einsetzen, Änderungen gegenüber dem 6.12. | Gilt als Arbeitsliste. Umsetzungsstand in der Abnahme vom 7.12. |
+| 07.12.2026 | [ABNAHME_20261207.md](./ABNAHME_20261207.md) | `eb1e21a`, Thesis `60ee9ff` | Prüfung der überarbeiteten Thesis: Urteil, Abgleich mit A1 bis A5 und B1 bis B8, Nachprüfungen, fünf verbleibende Pflichtpunkte, sieben freiwillige, zwei eigene Berichtigungen; am 8.12. ergänzt um Abschnitt 9 (Einführung der Fachbegriffe) , Abschnitt 10 (Aussagen in Kapitel 2 gegen den Rest der Arbeit) und Abschnitt 11 (Aufbau, Stand `c544573`) | Momentaufnahme. Abschnitt 3 gilt weiter, die offenen Listen sind durch die Prüfung vom 8.12. ersetzt. |
+| 08.12.2026 | [ABNAHME_20261208.md](./ABNAHME_20261208.md) | `dea7991`, Thesis `9c7230f` | Prüfung der Fassung vom 8.12.: Urteil zu Lesbarkeit, Ziel und Zwischenschritten; Umsetzung der 84 Kommentare der Betreuung; offene Liste A1 bis A9, B1 bis B5, C; nach der Zweitmeinung zur Lesbarkeit ergänzt ([Abgleich](./zweitmeinung/ABGLEICH_20261208.md)) | Aktuell. |
 | laufend | [TESTLAEUFE.md](./TESTLAEUFE.md) | je Lauf | Protokoll aller im Review ausgeführten Läufe | Wird fortgeschrieben. |
 
 ## Ordner
