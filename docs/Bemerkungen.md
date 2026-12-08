@@ -1,5 +1,11 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Herkunft der Songpaar-Nummern
+
+**Fragestellung.** Welche Einheiten bezeichnen P01 bis P11 und warum fehlen vier Nummern? Das Auswertungsprotokoll und eine unabhängige Gegenlese bestätigen die feste Sortierung der 22 Aufnahmegruppen. Die Paarliste aus Git-Stand `2a70dc1` wurde aus den Gruppenkennungen und dem Protokoll-Hash neu berechnet. Sämtliche elf gerichteten Paare stimmen überein. Der Vergleich mit `paare.csv` und den Ausschlüssen in `p11/run02_verified.json` bestätigt für P04, P05, P08 und P11 ein ungeprüftes bzw. nicht verifizierbares Beatraster des Ausgangssongs. Die Nummern blieben nach der Auswahl unverändert.
+
+**Prüfläufe und Ergebnis.** Drei Neusätze mit `tectonic --only-cached --keep-logs --keep-intermediates` sowie drei Abnahmen mit `pruefe_korrekturen.py` in der Projekt-venv, einschließlich der Paarrekonstruktion. Nach der ersten Prüfung wurde der Text von allgemeinen Timingprüfungen auf die Verifikation des Beatr asters der Ausgangsaufnahme präzisiert. Der dritte Satz prüfte Overleaf `319859a` nach dem Rebase. 82 Seiten, 27 referenzierte Abbildungen und Tabellen, 31 Literaturtitel, 301 gültige interne Links. Die nächsten eingegangenen Kommentare betreffen „artefact“ und „provenance“ in der Implementierungsbeschreibung. [Endabnahme](../output/thesis_overleaf_20261208_r18/abnahme-319859a.txt)
+
 ## 08.12.2026 · Fazit, gekürzter Anhang und Gegenprüfung der TODOs
 
 **Fragestellung und Umfang.** Geprüft wurden der aktuelle Quellbaum und die Kommentarhistorie der TeX- und BibTeX-Dateien mit `git log --reverse -p -U0`, einschließlich der Schreibweise „TODOL“ und unmarkierter redaktioneller Anmerkungen. Zwischenstände derselben Eingabe sind keine eigenen Aufträge. Die unabhängige Gegenlese verglich die alten Kommentare mit Manuskript und Evidenz. Der seit `45c6705` leere Marker in Kapitel 3 hatte laut Historie nie einen Auftragstext. „NOT TODO“ in Kapitel 2 bittet ausdrücklich darum, nichts zu ändern. Während des Veröffentlichens kam eine weitere Frage zur Herkunft der Songpaar-IDs hinzu. Ältere Forschungsaufträge wie die Messung des Korrekturaufwands im Tanzeinsatz und die Rückmeldung einer projektfremden Person zur Leseprobe haben weiterhin keinen Abschlussnachweis.

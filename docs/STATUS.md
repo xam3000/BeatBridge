@@ -1,3 +1,7 @@
+# 08.12.2026 – Herkunft der Songpaar-Nummern
+
+Abschnitt 3.8 erklärt die Paarbildung vor Beginn der Bewertung. Tabelle 5.2 erläutert, warum vier Paar-Nummern fehlen. Der Einstieg in die Hörurteile verweist auf diese Tabelle. Overleaf `319859a`. [Masterarbeit](../output/thesis_overleaf_20261208_r18/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--herkunft-der-songpaar-nummern)
+
 # 08.12.2026 – Fazit, gekürzter Anhang und Gegenprüfung der TODOs
 
 In Overleaf `26e2ade` beginnt das Fazit mit den belegten Funktionen des Editors. Der Anhang umfasst zwei Seiten mit den Hörwertungen je Songpaar und den Einstellungen für den Fortsetzungsversuch. Die drei Beispiel-Mashups stehen beim Exporter. [Masterarbeit](../output/thesis_overleaf_20261208_r17/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--fazit-gekürzter-anhang-und-gegenprüfung-der-todos)
