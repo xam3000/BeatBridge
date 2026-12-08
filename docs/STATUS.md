@@ -1,3 +1,7 @@
+# 08.12.2026 – Fazit, gekürzter Anhang und Gegenprüfung der TODOs
+
+In Overleaf `26e2ade` beginnt das Fazit mit den belegten Funktionen des Editors. Der Anhang umfasst zwei Seiten mit den Hörwertungen je Songpaar und den Einstellungen für den Fortsetzungsversuch. Die drei Beispiel-Mashups stehen beim Exporter. [Masterarbeit](../output/thesis_overleaf_20261208_r17/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--fazit-gekürzter-anhang-und-gegenprüfung-der-todos)
+
 # 08.12.2026 – Forschungsfragen und Aussagegrenzen in der Diskussion
 
 Overleaf `adbbf64` verbindet jede Forschungsfrage mit dem zugehörigen Versuch. Abschnitt 6.4 erklärt, was die Bewertungen über musikalische Phrasen, andere Aufnahmen und neue Hörende aussagen. [Masterarbeit](../output/thesis_overleaf_20261208_r16/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--forschungsfragen-und-aussagegrenzen-in-der-diskussion)
