@@ -1,3 +1,7 @@
+# 08.12.2026 – Hörstudie mit elf vollständigen Sitzungen
+
+Overleaf `c6fba47` berichtet elf abgeschlossene Hörsitzungen und insgesamt 539 Bewertungen. Die Hauptanalyse verwendet den geprüften SQLite-Abzug aus dem Projektordner `hoertest`. Die Überwachung des Overleaf-Ordners ist auf Wunsch des Autors beendet. [Masterarbeit](../output/thesis_review_20261208_r24/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--hörstudie-mit-elf-vollständigen-sitzungen)
+
 # 08.12.2026 – Betreuungsreview vom 8. Dezember und freigegebene Hörstudienkohorte
 
 Overleaf `ca9ef4b` setzt die Punkte A1 bis A9, B1 bis B5 und die Strukturvorschläge der [Abnahme vom 8. Dezember](../review_jp/ABNAHME_20261208.md) um. Abweichend vom damaligen Review schließt die Hauptauswertung mit Freigabe der Betreuung auch die am 6. Dezember abgeschlossene Sitzung ein. Sie umfasst elf Sitzungen mit 539 Bewertungen. Die Übersicht der Datensätze steht in Abschnitt 3.3, der Editor eröffnet Kapitel 4, und Kapitel 5 behandelt erst die Stellenwahl und dann die Überblendung. [Masterarbeit](../output/thesis_review_20261208_r23/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--betreuungsreview-vom-8-dezember-und-freigegebene-hörstudienkohorte)

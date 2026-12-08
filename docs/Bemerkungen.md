@@ -1,5 +1,11 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Hörstudie mit elf vollständigen Sitzungen
+
+**Frage und Material.** Stimmen die elf in der Arbeit ausgewerteten Sitzungen mit dem vom Autor benannten Export im Hörtest-Ordner überein? Geprüft wurde `hoertest/beatbridge_hoertest_erhebung_responses_20261208_1549.sqlite` mit der Projekt-venv und lesendem SQLite-Zugriff. SHA-256 und Inhalt stimmen mit dem zuvor ausgewerteten Abzug überein. Die Datenbank enthält 18 Starts und elf vollständige Sitzungen mit jeweils 49 Studien- und zwei Übungsbewertungen. Die Arbeit berichtet die elf abgeschlossenen Sitzungen unmittelbar. [Kohortenprüfung](../output/thesis_review_20261208_r24/kohorte.txt)
+
+**Satz und Abnahme.** `tectonic --only-cached --keep-logs --keep-intermediates` und `.venv/Scripts/python.exe -B -X utf8 output/thesis_review_20261208_r24/pruefe_korrekturen.py` liefen erfolgreich. Die Prüfung umfasst die Studienmittel, die elf Profile, die aktualisierten Textstellen in Methodik und Anhang, alle Querverweise und die drei eingebundenen Originalseiten der Aufgabenstellung. Die PDF hat 86 Seiten, 27 referenzierte Tabellen und Abbildungen, 31 Literaturtitel und 301 geprüfte interne Links. Die Suche nach verbliebenen Fristformulierungen blieb ohne Treffer. `git diff --check` meldete keine Fehler. Nach der Veröffentlichung endet die laufende Beobachtung auf Wunsch des Autors. [PDF-Abnahme](../output/thesis_review_20261208_r24/abnahme-elf.txt)
+
 ## 08.12.2026 · Betreuungsreview vom 8. Dezember und freigegebene Hörstudienkohorte
 
 **Fragestellung und Material.** Welche Anmerkungen der Abnahme vom 8. Dezember und des Abgleichs mit der Zweitmeinung gelten auf dem aktuellen Manuskriptstand? Das Hauptrepo wurde mit `git pull --ff-only origin main` abgeglichen. Die redaktionelle Prüfung begann auf Overleaf `245f051`. In diesem Chat hat der Autor die Freigabe der Betreuung für die Abgabe vom 6. Dezember bestätigt. Das Manuskript unterscheidet den ursprünglich vorgesehenen Endtag, den Datenexport und diese Entscheidung. Die Zulassung der zwei Pilotsitzungen vor der Entblindung am 2. Dezember ist davon unabhängig.

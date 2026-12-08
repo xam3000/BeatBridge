@@ -2,7 +2,7 @@
 
 ## Betreuungsreview vom 8. Dezember 2026
 
-Umgesetzt in Overleaf `ca9ef4b`. Die Kapitelangaben beziehen sich auf die [gesetzte Fassung](../output/thesis_review_20261208_r23/CGThesis.pdf). Grundlage sind die [Abnahme](../review_jp/ABNAHME_20261208.md) und der [Abgleich mit der Zweitmeinung](../review_jp/zweitmeinung/ABGLEICH_20261208.md).
+Umgesetzt in Overleaf `ca9ef4b`, mit der abschließenden Textfassung zur Hörstudie in `c6fba47`. Die Kapitelangaben beziehen sich auf die [gesetzte Fassung](../output/thesis_review_20261208_r24/CGThesis.pdf). Grundlage sind die [Abnahme](../review_jp/ABNAHME_20261208.md) und der [Abgleich mit der Zweitmeinung](../review_jp/zweitmeinung/ABGLEICH_20261208.md).
 
 | Punkt | Umsetzung im Manuskript |
 |---|---|
@@ -21,7 +21,7 @@ Umgesetzt in Overleaf `ca9ef4b`. Die Kapitelangaben beziehen sich auf die [geset
 | B5 | Die Bildunterschrift zu Abbildung 4.1 weist den gezeigten Editor als deutschsprachig aus. |
 | C | Kapitel 5 folgt der Reihenfolge Stellenwahl, Mischen, Hören. Die Kapitelleisten zeigen den Editorzweig. Die drei Tempoberechnungen stehen beisammen, die Methodengrenzen in Kapitel 6.4 und Abbildung 3.2 neben dem zugehörigen Text. |
 
-**Entscheidung zur Abgabefrist.** Die Empfehlung aus dem Review, die Abgabe vom 6. Dezember auszuschließen, ist durch die ausdrückliche Freigabe der Betreuung überholt. Die Hauptanalyse umfasst elf abgeschlossene Sitzungen. Abschnitt 3.8.2 und Anhang A.1 nennen die zehn fristgerechten und die eine spätere Abgabe. [Prüfjournal](Bemerkungen.md#08122026--betreuungsreview-vom-8-dezember-und-freigegebene-hörstudienkohorte)
+**Hörstudie.** Die Hauptanalyse umfasst alle elf abgeschlossenen Sitzungen aus dem SQLite-Abzug im Hörtest-Ordner. [Prüfjournal](Bemerkungen.md#08122026--hörstudie-mit-elf-vollständigen-sitzungen)
 
 ## Abnahme der Korrekturen zu A5.5, A1 und B2
 
