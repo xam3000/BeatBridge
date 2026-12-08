@@ -1,3 +1,7 @@
+# 08.12.2026 – Technischen Mischfehler und Kontrollvergleich erläutert
+
+Overleaf-Commit `95cbd03` erklärt den Proxy-Loss an den Eigenschaften der Mischung und beschreibt, wie der Tausch vorhergesagter Kurven die Anpassung an eine Passage prüft. [Masterarbeit](../output/thesis_overleaf_20261208_r13/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--technischer-mischfehler-und-kurventausch)
+
 # 08.12.2026 – Datensätze und Auswertungsgrößen im Überblick
 
 Tabelle 5.1 im veröffentlichten Overleaf-Stand `2c3a58c` führt die Daten der Controller, des Fortsetzungsrankers, der Kandidatenprüfung und der Hörstudie mit ihren jeweiligen Zähleinheiten zusammen. Die Pipeline verwendet kapitelübergreifend „Evaluate transitions“. [Masterarbeit](../output/thesis_overleaf_20261208_r12/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--datensatzübersicht-und-begriffe-für-übergänge)

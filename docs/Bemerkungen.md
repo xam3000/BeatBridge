@@ -1,5 +1,11 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Technischer Mischfehler und Kurventausch
+
+**Fragestellung.** Vermitteln die Definition und die Ergebnisse, wofür der Proxy-Loss steht und was beim Kurventausch konstant bleibt? Der Literaturteil und Abschnitt 5.4 beschreiben den Fehler als gewichtete Abweichung von messbaren Kriterien für Pegel, Kurvenform und Gesang. Bei jedem Tausch bleiben Audio und trainierter Controller gleich. Eingesetzt werden die Kurven für andere Passagen derselben Länge, auch solche aus demselben Songpaar. Die Gegenlese verglich dies mit `src/evaluation/controller_response.py` und der Auswertung. Der vorab festgelegte Studienlauf und die gleiche Initialisierung bei einer Wiederholung bleiben erkennbar. Die numerischen Seeds für Reproduktion und Bootstrap stehen im Anhang.
+
+**Prüfläufe und Ergebnis.** Tectonic setzte das Manuskript mit `--only-cached --keep-logs --keep-intermediates` in `output/thesis_overleaf_20261208_r13`. Die PDF-/Evidenzabnahme der Projekt-venv bestand mit 85 Seiten, 27 referenzierten Abbildungen und Tabellen, 31 Literaturtiteln und 312 gültigen internen Links. Alle Seiten wurden mit Poppler gerendert. Auf PDF-Seite 57 wurden der Übergang zur Tabelle und die Beschreibung des Kurventauschs gesichtet. Overleaf hat Commit `95cbd03` angenommen. Beim Abgleich blieb ein neuer Hinweis zur Verständlichkeit weiterer Ergebnisabschnitte erhalten. [Abnahme](../output/thesis_overleaf_20261208_r13/abnahme-5f14d93.txt) · [Masterarbeit](../output/thesis_overleaf_20261208_r13/CGThesis.pdf)
+
 ## 08.12.2026 · Datensatzübersicht und Begriffe für Übergänge
 
 **Fragestellung und Abgleich.** Tabelle 5.1 nennt für jede Aufgabe, ob Fenster, Suchanfragen, Cue-Paare, gerenderte Clips oder Wertungen gezählt wurden. Die Gegenlese verglich die Zahlen mit den Split- und Ergebnisprotokollen. Besonders wichtig sind die 636 exportierten gegenüber den 622 tatsächlich verwendeten variablen Validierungsfenstern und die Trennung von 26 Entwicklungspaaren und sieben Hörstudienpaaren. Die Detailauswertung einer Parametersuche, die keinen ausgewerteten Controller lieferte, wurde aus dem Ergebnisteil entfernt. Die vier tatsächlich verglichenen Controller und ihre negativen Ergebnisse bleiben nachvollziehbar.
