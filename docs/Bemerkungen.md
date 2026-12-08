@@ -1,5 +1,13 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Verständliche Begriffe für Audioanalyse und Datensatzprüfung
+
+**Fragestellung.** Welche Dateien oder hörbaren Fehler waren mit „artefact“ gemeint, und wie kann man die Herkunft eines Ergebnisses nachvollziehen? Die TeX-Dateien wurden auf beide englischen Schreibweisen und auf „provenance“ geprüft. Die Methodik nennt nun die gespeicherte Analyse und die konkreten Daten. Die Implementierung verfolgt einen Ergebniswert zurück zu Modell, Aufnahmen und Beatraster. Vier gegen den Code und die Methodik geprüfte Schritte ersetzen das Pseudocode-Listing. Die unabhängige Gegenlese prüfte Lücken im Beatmatching, die Berücksichtigung der Datensplits und die Normalisierung von spektralem Fluss und Onset-Stärke. Der Methodenteil und Kapitel 4 stimmen darin überein, dass der neuere Matcher bei ausreichender Abdeckung einzelne unzugeordnete Schläge zulässt.
+
+**Prüfläufe und Ergebnis.** Vier lokale Sätze mit `tectonic --only-cached --keep-logs --keep-intermediates`: erste Lesefassung, Überarbeitung des Gridabschnitts, Fassung nach Gegenlese und Veröffentlichung nach Konfliktauflösung (`9c7230f`). Die PDF- und Datenprüfung mit der Projekt-venv bestand auf der ersten, der gegengelesenen und der veröffentlichten Fassung. Die Seite mit den vier Datensatzprüfungen wurde nach dem Poppler-Render gesichtet. Endstand 82 Seiten, 27 referenzierte Abbildungen und Tabellen, 31 Literaturtitel, 301 gültige interne Links. [Endabnahme](../output/thesis_overleaf_20261208_r19/abnahme-9c7230f.txt)
+
+**Offener Auftrag.** Beim Abgleich erschien der Kommentar zur neuen Studiendatenbank. Die Dateisuche im Projekt, einschließlich ignorierter Dateien, und der Abgleich mit der dokumentierten Schlussauswertung ergaben bislang nur den etablierten Abzug vom 2. Dezember und dessen identische Kopie sowie ältere oder synthetische Bestände. Der am 5. Dezember bestätigte Lauf beruht auf diesem Abzug. Der Pfad zum angekündigten neuen Export wurde erfragt. Bis zum Datenabgleich bleiben der Kommentar und die bisher belegten Studienzahlen stehen.
+
 ## 08.12.2026 · Herkunft der Songpaar-Nummern
 
 **Fragestellung.** Welche Einheiten bezeichnen P01 bis P11 und warum fehlen vier Nummern? Das Auswertungsprotokoll und eine unabhängige Gegenlese bestätigen die feste Sortierung der 22 Aufnahmegruppen. Die Paarliste aus Git-Stand `2a70dc1` wurde aus den Gruppenkennungen und dem Protokoll-Hash neu berechnet. Sämtliche elf gerichteten Paare stimmen überein. Der Vergleich mit `paare.csv` und den Ausschlüssen in `p11/run02_verified.json` bestätigt für P04, P05, P08 und P11 ein ungeprüftes bzw. nicht verifizierbares Beatraster des Ausgangssongs. Die Nummern blieben nach der Auswahl unverändert.

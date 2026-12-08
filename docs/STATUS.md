@@ -1,3 +1,7 @@
+# 08.12.2026 – Verständliche Begriffe für Audioanalyse und Datensatzprüfung
+
+Overleaf `9c7230f` erklärt Rasterabgleich, Datensatzprüfung und Herkunft der Ergebniswerte in Kapitel 4. Für den neuen Kommentar zur Aktualisierung der Hörstudie fehlt der im Kommentar genannte neuere Datenbankabzug. [Masterarbeit](../output/thesis_overleaf_20261208_r19/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--verständliche-begriffe-für-audioanalyse-und-datensatzprüfung)
+
 # 08.12.2026 – Herkunft der Songpaar-Nummern
 
 Abschnitt 3.8 erklärt die Paarbildung vor Beginn der Bewertung. Tabelle 5.2 erläutert, warum vier Paar-Nummern fehlen. Der Einstieg in die Hörurteile verweist auf diese Tabelle. Overleaf `319859a`. [Masterarbeit](../output/thesis_overleaf_20261208_r18/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--herkunft-der-songpaar-nummern)
