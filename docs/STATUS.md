@@ -1,3 +1,7 @@
+# 08.12.2026 – KI-Nutzung in Entwicklung, Manuskript und Betreuung offengelegt
+
+In Overleaf `b494bfc` steht „Use of Generative AI“ direkt hinter dem Literaturverzeichnis und vor dem Anhang. Der Autor nennt Codex bei der Entwicklung von BeatBridge und der Arbeit am Manuskript. Der Absatz zur Betreuung nennt Claude und das dokumentierte Gemini-Zweitreview. [Masterarbeit](../output/thesis_overleaf_20261208_r21/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--ki-nutzung-in-entwicklung-manuskript-und-betreuung-offengelegt)
+
 # 08.12.2026 – Neue Hörstudiendaten und Abschluss der redaktionellen TODOs
 
 Der veröffentlichte Overleaf-Stand `da1448a` berücksichtigt elf abgeschlossene Hörsitzungen bei 18 Starts. Eingeschlossen ist die verspätete Abgabe vom 6. Dezember. Alle ausformulierten redaktionellen TODOs der Kommentarserie sind umgesetzt. Die empirische Prüfung im Tanzeinsatz und die externe Leseprobe bleiben offen. [Masterarbeit](../output/thesis_overleaf_20261208_r20/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--neue-hörstudiendaten-und-abschluss-der-redaktionellen-todos)
