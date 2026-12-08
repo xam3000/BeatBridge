@@ -1,3 +1,7 @@
+# 08.12.2026 – Hörstudienergebnisse und Selbstauskunft klarer getrennt
+
+Die veröffentlichte Fassung `9ceac0c` nennt die beiden zentralen Hörvergleiche direkt zu Beginn von Abschnitt 5.6. Daten über die Auswahl der Clips stehen jetzt bei den Kandidatenbeständen. Die PDF-Abnahme bestand auch nach dem letzten Overleaf-Abgleich. [Masterarbeit](../output/thesis_overleaf_20261208_r15/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--hörstudienergebnisse-und-profil-der-hörenden)
+
 # 08.12.2026 – MERT und Fortsetzungsversuche verständlicher dargestellt
 
 Overleaf-Commit `538ab81` erläutert MERT vor dem Ergebnisvergleich. Abschnitt 5.5 unterscheidet den kontrollierten Wechsel der Eingabefenster, das erneute Rankertraining und die spätere Auswahl von Übergängen zwischen Songs. [Masterarbeit](../output/thesis_overleaf_20261208_r14/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--mert-und-interpretation-der-fortsetzungsversuche)
