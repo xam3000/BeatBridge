@@ -1,3 +1,7 @@
+# 08.12.2026 – Hörstudie mit Stimulusübersicht und Playeransicht
+
+Die Fassung `129d96e` nennt die zehn abgeschlossenen Sitzungen zu Beginn der Hörstudie. Tabelle 3.3 zeigt die sieben Varianten je Songpaar. Abbildung 3.3 zeigt die anonyme Bewertungsoberfläche. Methodik und Implementierung erläutern die beiden Beat-Matcher und die Grenzen der historischen Zuordnung. [Masterarbeit](../output/thesis_overleaf_20261208_r11/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--hörmaterial-stichprobe-und-beat-matcher)
+
 # 08.12.2026 – Lernweg und Bewertungsgrößen im Manuskript illustriert
 
 In Overleaf-Commit `ef35230` zeigt Abbildung 3.2, wie der Mischfehler zur Aktualisierung des Controllers beiträgt. Tabelle 3.2 benennt die Pegel an den Fensterenden und erklärt die Behandlung von Gesang. Takterkennung und geschätzte Positionen sind im Methodenteil und in der Implementierung unterschieden. [Masterarbeit](../output/thesis_overleaf_20261208_r10/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--trainingsgrafik-zielgrößen-und-herkunft-der-taktpositionen)

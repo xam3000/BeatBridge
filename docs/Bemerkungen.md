@@ -1,5 +1,15 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Hörmaterial, Stichprobe und Beat-Matcher
+
+**Fragestellung.** Welche Bedingungen hörte eine Person pro Songpaar, wie belastbar ist die Teilnehmerzahl und auf welche Analysen gehen die Taktraster zurück? Der Abgleich mit dem Abschlussbericht und dem Protokoll ergab zehn abgeschlossene Sitzungen, sieben Paare und sieben Bewertungen pro Paar. Die 49 Bewertungen pro Sitzung umfassen sechs Kombinationen aus Cue-Wahl und Überblendung sowie einen harten Schnitt pro Paar. Zwei Übungsclips zählen separat. Individuelle Sitzungskennungen belegen keine eindeutige Personenzahl. Die Gegenlese bestätigte auch, dass keine erneuten Trainings unter Ausschluss einzelner Merkmalsgruppen durchgeführt wurden.
+
+**Matcher.** Das Analyseprotokoll und die Aufrufe in `src/mashup.py`, `src/ml/variable_waveform_cache.py` und `src/evaluation/p11_stimuli.py` belegen die Unterschiede von altem nächstem Nachbarn und neuer zeitlich geordneter Eins-zu-eins-Zuordnung. Die [Auswertung der 394 Trainings- und Validierungscaches](masterarbeit/REVIEW_JP_TEMPO_20261123.md) belegt den neueren Matcher bei 329 Caches. Bei 65 fehlt die Herkunftsangabe. Eine Zuordnung dieser 65 zum alten Matcher wäre unbelegt.
+
+**Prüfläufe.** Für den Playerausschnitt wurde der unveränderte Anzeige-Code von `hoertest/player.html` lokal mit sieben anonymen Beispielclips und ungesetzten Antworten dargestellt. Eine erste Ausführung von Chrome mit `--headless` lieferte zum Zeitpunkt der Kontrolle noch keine Bilddatei. Die Wiederholung mit explizitem Warten ergab den Screenshot. Die Zeitwerte sind Beispieldaten. Der Neusatz mit `tectonic --only-cached --keep-logs --keep-intermediates` in `output/thesis_overleaf_20261208_r11` und die PDF-/Evidenzabnahme mit der Projekt-venv bestanden. Der Prüfer fordert nun ausdrücklich die neue Tabelle und die neue Abbildung. Alle 85 Seiten wurden gerendert. Auf PDF-Seiten 39 und 40 sind Stimulusübersicht und Playerausschnitt im Zusammenhang sichtbar. Ergebnis waren 26 referenzierte Abbildungen und Tabellen, 31 Literaturtitel und 308 interne Links. [Abnahme](../output/thesis_overleaf_20261208_r11/abnahme-a0bb425.txt)
+
+**Veröffentlichung.** Overleaf hat Commit `129d96e` angenommen. Die weitere Durchsicht betrifft die Begriffe für Übergänge und die Übersicht der Datensätze im Ergebniskapitel. [Masterarbeit](../output/thesis_overleaf_20261208_r11/CGThesis.pdf)
+
 ## 08.12.2026 · Trainingsgrafik, Zielgrößen und Herkunft der Taktpositionen
 
 **Fragestellung.** Welche Schritte verändern beim Lernen die Mischkurve, welche Fehler misst die Tabelle und wie wurde das Taktraster ermittelt? Die Gegenlese verglich die Methoden mit Kapitel 4 und dem Protokollindex im Anhang. Der Methodenteil konzentriert sich jetzt auf Datensplits, Optimierung und Modellwahl. Technische Einzelheiten zur Dateiprüfung stehen bei der Implementierung. Die Bezeichnung „grid provenance“ wurde an den Fundstellen in Methodik, Implementierung, Pseudocode und Protokollindex konkretisiert.
