@@ -1,3 +1,7 @@
+# 08.12.2026 – Dreiseitige Aufgabenstellung in der Masterarbeit eingebunden
+
+Overleaf `245f051` bindet die dreiseitige Aufgabenstellung zwischen Eigenständigkeitserklärung und deutscher Kurzfassung ein. Die 86-seitige PDF enthält die Vorlage auf den PDF-Seiten 4 bis 6. Die KI-Offenlegung folgt weiterhin auf das Literaturverzeichnis und steht jetzt auf PDF-Seite 83. [Masterarbeit](../output/thesis_overleaf_20261208_r22/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--dreiseitige-aufgabenstellung-in-der-masterarbeit-eingebunden)
+
 # 08.12.2026 – KI-Nutzung in Entwicklung, Manuskript und Betreuung offengelegt
 
 In Overleaf `b494bfc` steht „Use of Generative AI“ direkt hinter dem Literaturverzeichnis und vor dem Anhang. Der Autor nennt Codex bei der Entwicklung von BeatBridge und der Arbeit am Manuskript. Der Absatz zur Betreuung nennt Claude und das dokumentierte Gemini-Zweitreview. [Masterarbeit](../output/thesis_overleaf_20261208_r21/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--ki-nutzung-in-entwicklung-manuskript-und-betreuung-offengelegt)
