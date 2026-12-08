@@ -1,3 +1,7 @@
+# 08.12.2026 – Cue-Auswahl und Mischcontroller kapitelübergreifend erklärt
+
+Überarbeitet und auf Overleaf als `11bd55c` veröffentlicht sind die Cue-Vergleichsmethoden, das getrennte Training von Ranker und Controller sowie die Herleitung der maximalen Schrittweite einer Mischkurve. Die Fortsetzungsskizze steht am Anfang von Kapitel 3. [Masterarbeit](../output/thesis_overleaf_20261208_r9/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--cue-auswahl-training-und-differenzierbares-mischen)
+
 # 08.12.2026 – Manuskript auf Overleaf veröffentlicht
 
 Overleaf-Commit `96855e6` enthält die überarbeitete Masterarbeit mit der Pipelineübersicht und den Kapitelmarkierungen. Die PDF-Abnahme bestand. Bei Beendigung der Überwachung blieben in Kapitel 3 sechs ausformulierte TODOs und ein leerer Kommentar offen. [Masterarbeit](../output/thesis_overleaf_20261208_r8/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--veröffentlichung-des-overleaf-stands-96855e6)
