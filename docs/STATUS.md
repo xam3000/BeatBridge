@@ -1,3 +1,7 @@
+# 08.12.2026 – MERT und Fortsetzungsversuche verständlicher dargestellt
+
+Overleaf-Commit `538ab81` erläutert MERT vor dem Ergebnisvergleich. Abschnitt 5.5 unterscheidet den kontrollierten Wechsel der Eingabefenster, das erneute Rankertraining und die spätere Auswahl von Übergängen zwischen Songs. [Masterarbeit](../output/thesis_overleaf_20261208_r14/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--mert-und-interpretation-der-fortsetzungsversuche)
+
 # 08.12.2026 – Technischen Mischfehler und Kontrollvergleich erläutert
 
 Overleaf-Commit `95cbd03` erklärt den Proxy-Loss an den Eigenschaften der Mischung und beschreibt, wie der Tausch vorhergesagter Kurven die Anpassung an eine Passage prüft. [Masterarbeit](../output/thesis_overleaf_20261208_r13/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--technischer-mischfehler-und-kurventausch)
