@@ -1,5 +1,28 @@
 # Review JP – Umsetzungsplan und Übergabe
 
+## Betreuungsreview vom 8. Dezember 2026
+
+Umgesetzt in Overleaf `ca9ef4b`. Die Kapitelangaben beziehen sich auf die [gesetzte Fassung](../output/thesis_review_20261208_r23/CGThesis.pdf). Grundlage sind die [Abnahme](../review_jp/ABNAHME_20261208.md) und der [Abgleich mit der Zweitmeinung](../review_jp/zweitmeinung/ABGLEICH_20261208.md).
+
+| Punkt | Umsetzung im Manuskript |
+|---|---|
+| A1 | Kapitel 2.1 führt *proxy loss* als Fachbegriff für *mixing error* ein. Controller und *per-transition fit* haben in Text, Tabellen und Diagrammen dieselben Namen. |
+| A2 | Die Abschnitte über Audioanalyse, Kandidaten, Training und Bewertung führen vom jeweiligen Eingang zur Frage und zum Ergebnis des Schritts. |
+| A3 | Abschnitt 3.6 erklärt die vier Controller im Überblick. Auf die Basiskurven und Renderer folgen die Verlustfunktion und die einzelnen Modelle. |
+| A4 | Kapitel 4 beginnt mit dem grafischen Editor. Die Komponententabelle hat zwei Spalten. Abschnitt 3.4.2 beschreibt den lokalen Tempotest. |
+| A5 | Kapitel 3 führt die Scoring-Heads, Modellstarts und den Score für fertiges Audio ein. Kapitel 5 erklärt die über gemeinsame Aufnahmen verbundenen Paare. |
+| A6 | Die früheren Datensätze, der Einpersonenversuch vom November und die doppelte Beschreibung des fehlgeschlagenen Laufs sind gekürzt. In 5.3 steht das Ergebnis mit isolierten Ausschnitten zuerst. |
+| A7 | Abschnitt 3.3 nennt je Versuch Zähleinheit, Trainings- und Auswertungsumfang. Für die variable Validierung unterscheidet er 636 exportierte von 622 angenommenen Fenstern. |
+| A8 | Audiobegriffe wie dBFS, True Peak und Chroma sind erklärt. Die vollständige Kanalliste ist im begleitenden Repository verortet. |
+| A9 | Abschnitt 3.8.2 zeigt drei Formeln mit definierten Vorzeichen und Beträgen. Der Gesangs- und Transiententerm wird musikalisch eingeführt. Das Fazit nennt 72,24 % und 68,49 % als Grundwerte. |
+| B1 | Abschnitt 5.6 vergleicht den Schnitt (3,92) mit Equal Power (4,50) und der angepassten Kurve (4,46). Jede Sitzung hörte je Paar nur einen Schnitt. |
+| B2 | Abschnitt 3.8.2 nennt die Entscheidung über beide Pilotsitzungen vor der Entblindung und die spätere Zustimmung der Betreuung. |
+| B3 und B4 | Kapitel 2 trennt verwendete Analysemethoden von Forschungsbeispielen und benennt die tatsächlich geprüften Modell-, Ranking- und Hörbedingungen. |
+| B5 | Die Bildunterschrift zu Abbildung 4.1 weist den gezeigten Editor als deutschsprachig aus. |
+| C | Kapitel 5 folgt der Reihenfolge Stellenwahl, Mischen, Hören. Die Kapitelleisten zeigen den Editorzweig. Die drei Tempoberechnungen stehen beisammen, die Methodengrenzen in Kapitel 6.4 und Abbildung 3.2 neben dem zugehörigen Text. |
+
+**Entscheidung zur Abgabefrist.** Die Empfehlung aus dem Review, die Abgabe vom 6. Dezember auszuschließen, ist durch die ausdrückliche Freigabe der Betreuung überholt. Die Hauptanalyse umfasst elf abgeschlossene Sitzungen. Abschnitt 3.8.2 und Anhang A.1 nennen die zehn fristgerechten und die eine spätere Abgabe. [Prüfjournal](Bemerkungen.md#08122026--betreuungsreview-vom-8-dezember-und-freigegebene-hörstudienkohorte)
+
 ## Abnahme der Korrekturen zu A5.5, A1 und B2
 
 Die drei Manuskriptbefunde der Gegenprüfung sind geschlossen. Für die Abgabe stehen die projektfremde Drei-Satz-Leseprobe sowie die Commits des Autors für Thesis und Hauptrepository aus. [Abgabefassung](../output/thesis_abgabe_20261207_korrigiert/CGThesis.pdf) · [Leseprobe](../output/thesis_abgabe_20261207_korrigiert/Leseprobe.pdf) · [Prüfjournal](Bemerkungen.md#07122026--prüfung-der-korrekturen-zu-a55-a1-und-b2)

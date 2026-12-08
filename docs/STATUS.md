@@ -1,3 +1,7 @@
+# 08.12.2026 – Betreuungsreview vom 8. Dezember und freigegebene Hörstudienkohorte
+
+Overleaf `ca9ef4b` setzt die Punkte A1 bis A9, B1 bis B5 und die Strukturvorschläge der [Abnahme vom 8. Dezember](../review_jp/ABNAHME_20261208.md) um. Abweichend vom damaligen Review schließt die Hauptauswertung mit Freigabe der Betreuung auch die am 6. Dezember abgeschlossene Sitzung ein. Sie umfasst elf Sitzungen mit 539 Bewertungen. Die Übersicht der Datensätze steht in Abschnitt 3.3, der Editor eröffnet Kapitel 4, und Kapitel 5 behandelt erst die Stellenwahl und dann die Überblendung. [Masterarbeit](../output/thesis_review_20261208_r23/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--betreuungsreview-vom-8-dezember-und-freigegebene-hörstudienkohorte)
+
 # 08.12.2026 – Dreiseitige Aufgabenstellung in der Masterarbeit eingebunden
 
 Overleaf `245f051` bindet die dreiseitige Aufgabenstellung zwischen Eigenständigkeitserklärung und deutscher Kurzfassung ein. Die 86-seitige PDF enthält die Vorlage auf den PDF-Seiten 4 bis 6. Die KI-Offenlegung folgt weiterhin auf das Literaturverzeichnis und steht jetzt auf PDF-Seite 83. [Masterarbeit](../output/thesis_overleaf_20261208_r22/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--dreiseitige-aufgabenstellung-in-der-masterarbeit-eingebunden)
