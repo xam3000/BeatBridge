@@ -1,5 +1,13 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Trainingsgrafik, Zielgrößen und Herkunft der Taktpositionen
+
+**Fragestellung.** Welche Schritte verändern beim Lernen die Mischkurve, welche Fehler misst die Tabelle und wie wurde das Taktraster ermittelt? Die Gegenlese verglich die Methoden mit Kapitel 4 und dem Protokollindex im Anhang. Der Methodenteil konzentriert sich jetzt auf Datensplits, Optimierung und Modellwahl. Technische Einzelheiten zur Dateiprüfung stehen bei der Implementierung. Die Bezeichnung „grid provenance“ wurde an den Fundstellen in Methodik, Implementierung, Pseudocode und Protokollindex konkretisiert.
+
+**Prüfläufe.** Die Projekt-venv erzeugte mit `training_flow()` aus `overleaf/images/transition-figures.py` eine Vektorgrafik für Abbildung 3.2. Die bestehende Pegelkurve darunter stammt weiterhin aus dem Vier-Takt-Validierungsbeispiel. Der Neusatz mit `tectonic --only-cached --keep-logs --keep-intermediates` in `output/thesis_overleaf_20261208_r10` gelang. Bei der [ersten Abnahme](../output/thesis_overleaf_20261208_r10/abnahme-5344647.txt) trennte ein Seitenumbruch das Wort „algorithms“. Die PDF-Textextraktion setzte den laufenden Kapiteltitel zwischen beide Hälften. Nach Abgleich der beiden Originalseiten entfernt die lokale Prüfkopie beim Zusammenfügen innerhalb eines Abschnitts diesen Kolumnentitel. Die [Wiederholung](../output/thesis_overleaf_20261208_r10/abnahme-final.txt) bestand mit 85 Seiten, 24 referenzierten Abbildungen und Tabellen, 31 Literaturtiteln und 306 internen Links. Alle Seiten wurden mit Poppler gerendert. Auf PDF-Seiten 35 und 36 sind Lernweg, Pegelkurven, Legende und die erklärten Tabellenzeilen lesbar.
+
+**Veröffentlichung.** Overleaf hat Commit `ef35230` nach Einbeziehung der während der Abnahme eingegangenen Kommentare angenommen. Nächste Hinweise betreffen die Reichweite der Ablationsaussagen und die Darstellung der Hörstudie. [Masterarbeit](../output/thesis_overleaf_20261208_r10/CGThesis.pdf)
+
 ## 08.12.2026 · Cue-Auswahl, Training und differenzierbares Mischen
 
 **Fragestellung.** Treffen die sechs offenen Kommentare aus Kapitel 3 auch auf andere Kapitel zu? Die Gegenlese identifizierte die unklare Bezeichnung „classical“ in Forschungsfrage 2, im Literaturkapitel und in der Ergebnistabelle. Die neue Fassung erklärt dort den Unterschied zwischen gemessenen Audiomerkmalen und MERT-Merkmalen. In Kapitel 3 unterscheidet sie den darauf trainierten Fortsetzungsranker von der Cue-Regel mit sechs festen Gewichten. Diskussion und Ausblick hatten diesen Unterschied bereits korrekt benannt. Das Zwölf-Takt-Beispiel bezieht sich auf die Skizze am Anfang des Methodenkapitels. Die Trainingseinstellungen haben eigene Unterabschnitte für Ranker und Mischcontroller.

@@ -1,3 +1,7 @@
+# 08.12.2026 – Lernweg und Bewertungsgrößen im Manuskript illustriert
+
+In Overleaf-Commit `ef35230` zeigt Abbildung 3.2, wie der Mischfehler zur Aktualisierung des Controllers beiträgt. Tabelle 3.2 benennt die Pegel an den Fensterenden und erklärt die Behandlung von Gesang. Takterkennung und geschätzte Positionen sind im Methodenteil und in der Implementierung unterschieden. [Masterarbeit](../output/thesis_overleaf_20261208_r10/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--trainingsgrafik-zielgrößen-und-herkunft-der-taktpositionen)
+
 # 08.12.2026 – Cue-Auswahl und Mischcontroller kapitelübergreifend erklärt
 
 Überarbeitet und auf Overleaf als `11bd55c` veröffentlicht sind die Cue-Vergleichsmethoden, das getrennte Training von Ranker und Controller sowie die Herleitung der maximalen Schrittweite einer Mischkurve. Die Fortsetzungsskizze steht am Anfang von Kapitel 3. [Masterarbeit](../output/thesis_overleaf_20261208_r9/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--cue-auswahl-training-und-differenzierbares-mischen)
