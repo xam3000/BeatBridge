@@ -1,3 +1,7 @@
+# 08.12.2026 – Forschungsfragen und Aussagegrenzen in der Diskussion
+
+Overleaf `adbbf64` verbindet jede Forschungsfrage mit dem zugehörigen Versuch. Abschnitt 6.4 erklärt, was die Bewertungen über musikalische Phrasen, andere Aufnahmen und neue Hörende aussagen. [Masterarbeit](../output/thesis_overleaf_20261208_r16/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--forschungsfragen-und-aussagegrenzen-in-der-diskussion)
+
 # 08.12.2026 – Hörstudienergebnisse und Selbstauskunft klarer getrennt
 
 Die veröffentlichte Fassung `9ceac0c` nennt die beiden zentralen Hörvergleiche direkt zu Beginn von Abschnitt 5.6. Daten über die Auswahl der Clips stehen jetzt bei den Kandidatenbeständen. Die PDF-Abnahme bestand auch nach dem letzten Overleaf-Abgleich. [Masterarbeit](../output/thesis_overleaf_20261208_r15/CGThesis.pdf) · [Prüfjournal](Bemerkungen.md#08122026--hörstudienergebnisse-und-profil-der-hörenden)

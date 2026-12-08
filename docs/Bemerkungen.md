@@ -1,5 +1,11 @@
 # Beobachtungen, Entscheidungen und Gelerntes
 
+## 08.12.2026 · Forschungsfragen und Aussagegrenzen in der Diskussion
+
+**Fragestellung und Daten.** Sind die drei Forschungsfragen und die Paarbeispiele ohne Rücksprung verständlich? Die Gegenlese verglich Kapitel 1, die Ergebnistabellen und `output/review_jp_20261118/p12_auswertung/abschluss_20261205/paare.csv`. Auf P09 lag die Zufallsauswahl um 1,07 Punkte vor dem Mittel der beiden Selektoren, auf P07 lag dieses Mittel um 0,53 Punkte vorn. Die Diskussion benennt die Vergleiche, führt in die Gültigkeitsgrenzen ein, verwendet die englische Übersetzung der Aufgabenstellung und erklärt, welche Materialien für eine Wiederholung zugänglich sein müssten. Der Anhang ordnet den Hörvergleich der Selektoren beiden betroffenen Forschungsfragen zu.
+
+**Prüfläufe und Ergebnis.** Drei PDF-Sätze mit `tectonic --only-cached --keep-logs --keep-intermediates` im Overleaf-Ordner, je eine PDF- und Evidenzprüfung mit der Projekt-venv. Im ersten Satz ragte die Einleitung zu Abschnitt 6.4 um 1,75 pt über den Rand. Eine kürzere Formulierung bestand die zweite Prüfung. Während des Veröffentlichens kamen weitere Kommentare hinzu. Nach dem Rebase lief die vollständige Abnahme auch auf `adbbf64` durch. 85 Seiten, 27 referenzierte Abbildungen und Tabellen, 31 Literaturtitel, 313 gültige interne Links. Die gerenderten PDF-Seiten 67 und 69 wurden gesichtet. Als Nächstes folgen der Einstieg ins Fazit und die Auswahl der Zusatzmaterialien. [Endabnahme](../output/thesis_overleaf_20261208_r16/abnahme-adbbf64.txt)
+
 ## 08.12.2026 · Hörstudienergebnisse und Profil der Hörenden
 
 **Fragestellung.** Sind die wichtigsten Höreindrücke beim Überfliegen verständlich, und lässt sich die Selbstauskunft der Hörenden von der Auswahl der Clips unterscheiden? Abschnitt 5.6 beginnt jetzt mit beiden Vergleichen auf der Sieben-Punkte-Skala. Die Berechnung der zugelassenen Cue-Paare steht bei den Kandidatenbeständen in Abschnitt 5.2. Die Tabelle zum Hörprofil nennt ausdrücklich den Fragebogen. Die Gegenlese verglich die 420 Wertungen für Überblendungen, die 70 Schnitturteile sowie 16 im Auswertungsstand dokumentierte Starts gegenüber 17 Starts insgesamt. Der letzte Start ohne Wertung ist im Anhang erläutert.
